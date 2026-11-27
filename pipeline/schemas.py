@@ -1,0 +1,68 @@
+"""Contratos JSON (Pydantic) da extração estruturada de cada feedback."""
+from typing import Literal, Optional, get_args
+
+from pydantic import BaseModel, Field, field_validator, model_validator
+
+TipoRelato = Literal["problema", "duvida", "sugestao", "elogio", "outro"]
+Persona = Literal["creator", "marca", "produtor", "indefinida"]
+Severidade = Literal["baixa", "media", "alta", "nao_aplicavel"]
+
+# Etapas da jornada: seguem o fluxo descrito no briefing da YouShop.
+# NÃO são categorias de problema: os problemas são descobertos depois,
+# por embeddings + clustering.
+EtapaJornada = Literal[
+    "cadastro_do_produto",                  # inclui definir a comissão
+    "descoberta_e_inscricao_de_creators",   # escolher produto, inscrever, aprovar
+    "geracao_e_divulgacao_do_link",
+    "acompanhamento_de_desempenho",         # cliques, resultados, relatórios
+    "venda_e_atribuicao",                   # venda concluída, cancelamento, estorno
+    "comissao_e_pagamento",
+    "suporte_e_atendimento",
+    "outra_ou_indefinida",
+]
+
+ETAPAS = list(get_args(EtapaJornada))
+TIPOS = list(get_args(TipoRelato))
+
+
+class ExtracaoFeedback(BaseModel):
+    tipo_relato: TipoRelato = Field(
+        description="problema, duvida, sugestao, elogio ou outro.")
+    persona: Persona = Field(
+        description="Persona deduzida SOMENTE do texto; 'indefinida' se não estiver claro.")
+    etapa_jornada: EtapaJornada = Field(
+        description="Etapa da jornada a que o relato se refere.")
+    problema_relatado: Optional[str] = Field(
+        default=None, description="O que o usuário relata, em uma frase neutra. null se não houver problema.")
+    dor: Optional[str] = Field(
+        default=None, description="A dificuldade ou frustração expressa. null se não houver.")
+    severidade: Severidade = Field(
+        description="Gravidade DESCRITA no relato (não a frequência).")
+    justificativa_severidade: Optional[str] = Field(
+        default=None, description="Por que essa severidade, com base no texto.")
+    impacto_possivel: Optional[str] = Field(
+        default=None, description="Efeito para o usuário, só se declarado ou claro no texto; senão null.")
+    evidencias: list[str] = Field(
+        min_length=1, max_length=3,
+        description="Trechos copiados LITERALMENTE do relato.")
+
+    @field_validator("problema_relatado", "dor", "justificativa_severidade",
+                     "impacto_possivel", mode="before")
+    @classmethod
+    def _vazio_vira_none(cls, v):
+        if v is None:
+            return None
+        if isinstance(v, str) and v.strip().lower() in ("", "null", "none", "n/a"):
+            return None
+        return v.strip() if isinstance(v, str) else v
+
+    @model_validator(mode="after")
+    def _coerencia(self):
+        if self.tipo_relato in ("problema", "duvida"):
+            if not self.problema_relatado:
+                raise ValueError("problema_relatado é obrigatório para problema/dúvida.")
+            if self.severidade == "nao_aplicavel":
+                raise ValueError("severidade não pode ser 'nao_aplicavel' para problema/dúvida.")
+        if self.tipo_relato == "elogio" and self.severidade != "nao_aplicavel":
+            raise ValueError("elogio deve ter severidade 'nao_aplicavel'.")
+        return self

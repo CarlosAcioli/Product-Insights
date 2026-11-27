@@ -1,0 +1,11 @@
+# Segredos: NUNCA versionar
+.env
+
+# Ambiente e lixo do Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Cache local de respostas da IA (regenerável)
+data/cache/

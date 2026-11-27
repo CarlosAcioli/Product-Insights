@@ -1,0 +1,2953 @@
+[
+  {
+    "feedback_id": "FB-001",
+    "user_id": "U-027",
+    "persona_declarada": "creator",
+    "canal": "Reunião com usuário",
+    "data": "2026-06-05",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "creator",
+      "etapa_jornada": "descoberta_e_inscricao_de_creators",
+      "problema_relatado": "O usuário relata dificuldade para escolher produtos para divulgar devido ao tamanho e à falta de critérios da lista.",
+      "dor": "Incerteza e dificuldade na seleção de produtos devido à falta de organização na lista.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalha o trabalho e gera incerteza que impede decisões, pois o usuário não sabe qual produto escolher.",
+      "impacto_possivel": "Dificuldade na tomada de decisão sobre quais produtos divulgar.",
+      "evidencias": [
+        "Não sei qual produto vale a pena divulgar.",
+        "A lista é enorme e sem critério."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "20f236476ede1633",
+      "gerado_em": "2026-11-27T03:14:29+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-002",
+    "user_id": "U-039",
+    "persona_declarada": "marca",
+    "canal": "Reunião com usuário",
+    "data": "2026-06-08",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "marca",
+      "etapa_jornada": "cadastro_do_produto",
+      "problema_relatado": "O usuário achou o cadastro de produto confuso por não entender onde definir a comissão dos creators.",
+      "dor": "Falta de clareza sobre o campo para definir a comissão durante o cadastro.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalha o processo de cadastro do produto e gera dúvida sobre a configuração da comissão.",
+      "impacto_possivel": "Dificuldade na configuração inicial do produto.",
+      "evidencias": [
+        "Cadastrar o produto foi confuso.",
+        "Não ficou claro onde defino a comissão dos creators."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "8f04ddc5610a9905",
+      "gerado_em": "2026-11-27T03:14:32+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-003",
+    "user_id": "U-018",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-06-10",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "creator",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "A comissão não foi creditada doze dias após a aprovação da venda.",
+      "dor": "Incerteza sobre o prazo para recebimento da comissão.",
+      "severidade": "media",
+      "justificativa_severidade": "Gera incerteza e impede saber quando o pagamento será realizado.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Minha venda aprovou há 12 dias e a comissão ainda não caiu.",
+        "Quando vou receber?"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "9c5cbf55985b2b78",
+      "gerado_em": "2026-11-27T03:14:34+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-004",
+    "user_id": "U-046",
+    "persona_declarada": "marca",
+    "canal": "Reunião com usuário",
+    "data": "2026-06-15",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "marca",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "O usuário relata que tem 40 creators inscritos e não sabe quais deles realmente realizam vendas.",
+      "dor": "A falta de clareza sobre o desempenho de vendas dos creators inscritos.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalha o acompanhamento e gera incerteza sobre a eficácia dos parceiros, mas não há perda financeira declarada ou bloqueio total.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Tenho 40 creators inscritos e não sei quais realmente vendem."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "541522dee043dd48",
+      "gerado_em": "2026-11-27T03:15:27+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-005",
+    "user_id": "U-070",
+    "persona_declarada": "creator",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-06-18",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "sugestao",
+      "persona": "indefinida",
+      "etapa_jornada": "outra_ou_indefinida",
+      "problema_relatado": null,
+      "dor": null,
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "O relato é uma sugestão de melhoria sem descrição de problema ou dor.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Podia ter modo escuro no app."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "5adf8340744ee89f",
+      "gerado_em": "2026-11-27T03:15:30+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-006",
+    "user_id": "U-028",
+    "persona_declarada": "creator",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-06-20",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "creator",
+      "etapa_jornada": "descoberta_e_inscricao_de_creators",
+      "problema_relatado": "Dificuldade em encontrar produtos do nicho de beleza na plataforma.",
+      "dor": "Necessidade de rolar a lista inteira para achar produtos específicos.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de um incômodo na busca, sem perda financeira declarada.",
+      "impacto_possivel": "Perda de tempo na busca por produtos.",
+      "evidencias": [
+        "Difícil achar produtos do meu nicho de beleza.",
+        "Tenho que rolar a lista inteira."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "8b9ff110fc533926",
+      "gerado_em": "2026-11-27T03:15:33+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-007",
+    "user_id": "U-042",
+    "persona_declarada": "produtor",
+    "canal": "Ticket de suporte",
+    "data": "2026-06-22",
+    "status": "alerta",
+    "avisos": [
+      "Persona inferida do texto (marca) difere da declarada na base (produtor). Mantida a declarada."
+    ],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "marca",
+      "etapa_jornada": "cadastro_do_produto",
+      "problema_relatado": "O usuário relata falta de orientação sobre o percentual de comissão adequado para oferecer.",
+      "dor": "Incerteza sobre qual valor definir como comissão devido à falta de direcionamento.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida sem perda financeira declarada ou bloqueio total.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Não sei qual percentual de comissão é razoável oferecer.",
+        "Faltou orientação."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "3b8c198e1f816fed",
+      "gerado_em": "2026-11-27T03:15:35+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-008",
+    "user_id": "U-019",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-06-25",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "indefinida",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "O usuário tem dúvidas sobre o prazo de liberação da comissão.",
+      "dor": "Falta de clareza sobre o dia em que o pagamento da comissão é realizado.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida sem menção a perda financeira ou bloqueio.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Não entendi o prazo de liberação da comissão.",
+        "Tem dia certo pra cair?"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "5982727e791e1d98",
+      "gerado_em": "2026-11-27T03:15:38+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-009",
+    "user_id": "U-058",
+    "persona_declarada": "produtor",
+    "canal": "Ticket de suporte",
+    "data": "2026-07-02",
+    "status": "alerta",
+    "avisos": [
+      "Persona inferida do texto (marca) difere da declarada na base (produtor). Mantida a declarada."
+    ],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "marca",
+      "etapa_jornada": "descoberta_e_inscricao_de_creators",
+      "problema_relatado": "O usuário não sabe onde aprovar os creators que se inscreveram.",
+      "dor": "Dificuldade para localizar a funcionalidade de aprovação de inscrições de creators.",
+      "severidade": "media",
+      "justificativa_severidade": "O usuário relata que creators se inscreveram há dias e ele não sabe onde aprovar, o que gera incerteza e impede a gestão dos inscritos.",
+      "impacto_possivel": "Atraso na aprovação de creators.",
+      "evidencias": [
+        "Creators se inscreveram há dias e eu não sei onde aprovar."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "ba7d157f7f7ce5b0",
+      "gerado_em": "2026-11-27T03:15:41+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-010",
+    "user_id": "U-029",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-07-03",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "indefinida",
+      "etapa_jornada": "descoberta_e_inscricao_de_creators",
+      "problema_relatado": "O usuário não encontrou filtro por categoria e relata que os itens aparecem misturados.",
+      "dor": "Dificuldade para encontrar produtos de forma organizada devido à falta de filtros.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida e de um incômodo pontual na navegação, sem perda financeira declarada.",
+      "impacto_possivel": "Dificuldade de navegação e busca na plataforma.",
+      "evidencias": [
+        "Existe filtro por categoria?",
+        "Não achei, só vejo tudo misturado."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "f0070e1e5f27865e",
+      "gerado_em": "2026-11-27T03:15:43+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-011",
+    "user_id": "U-063",
+    "persona_declarada": "creator",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-07-04",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "elogio",
+      "persona": "indefinida",
+      "etapa_jornada": "outra_ou_indefinida",
+      "problema_relatado": null,
+      "dor": null,
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "O relato é um elogio e não descreve problemas ou dores.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Adorei poder divulgar produtos sem estoque.",
+        "Fácil de começar."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "38dcd74f312e8fda",
+      "gerado_em": "2026-11-27T03:15:46+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-012",
+    "user_id": "U-047",
+    "persona_declarada": "marca",
+    "canal": "Ticket de suporte",
+    "data": "2026-07-06",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "sugestao",
+      "persona": "indefinida",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": null,
+      "dor": null,
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "O relato é uma sugestão de nova funcionalidade sem menção a problemas ou dores.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Gostaria de um ranking de creators por vendas geradas."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "10a625004a41c44a",
+      "gerado_em": "2026-11-27T03:15:49+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-013",
+    "user_id": "U-020",
+    "persona_declarada": "creator",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-07-08",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "O dinheiro demora muito para ser liberado.",
+      "dor": "Dificuldade de planejamento financeiro devido à demora na liberação do dinheiro.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalha o planejamento financeiro do usuário, gerando incerteza.",
+      "impacto_possivel": "Dificuldade de planejamento.",
+      "evidencias": [
+        "o dinheiro demora demais a liberar",
+        "Fica difícil planejar"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "ec0bf8f9b35524f8",
+      "gerado_em": "2026-11-27T03:15:51+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-014",
+    "user_id": "U-040",
+    "persona_declarada": "marca",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-07-10",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "cadastro_do_produto",
+      "problema_relatado": "O formulario de cadastro apresenta excesso de campos sem explicacao sobre a utilidade de cada um.",
+      "dor": "Dificuldade para preencher o formulario devido a falta de instrucoes.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Gera incomodo e falta de clareza, mas sem perda financeira ou bloqueio total declarados.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "O formulário de cadastro tem muitos campos e não explica pra que serve cada um."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "5bdaf9a13420120a",
+      "gerado_em": "2026-11-27T03:15:54+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-015",
+    "user_id": "U-034",
+    "persona_declarada": "creator",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-07-12",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "suporte_e_atendimento",
+      "problema_relatado": "O usuário abriu um chamado e não obteve resposta em cinco dias.",
+      "dor": "Espera prolongada sem resposta ao suporte.",
+      "severidade": "alta",
+      "justificativa_severidade": "Houve ausência de resposta prolongada por cinco dias.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Abri chamado e ninguém respondeu em 5 dias."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "6c809ad39fe85ef2",
+      "gerado_em": "2026-11-27T03:15:57+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-016",
+    "user_id": "U-030",
+    "persona_declarada": "creator",
+    "canal": "Rede social",
+    "data": "2026-07-15",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "creator",
+      "etapa_jornada": "descoberta_e_inscricao_de_creators",
+      "problema_relatado": "O usuário deseja saber quais produtos vendem mais antes de realizar a inscrição.",
+      "dor": "Falta de informação sobre os produtos mais vendidos para orientar a escolha antes da inscrição.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida sobre funcionalidade sem perda financeira ou bloqueio declarados.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "queria saber quais produtos estão vendendo mais antes de me inscrever"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "96ea3c4212f5c752",
+      "gerado_em": "2026-11-27T03:15:59+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-017",
+    "user_id": "U-013",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-07-20",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "indefinida",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "O usuário não encontrou a contagem de cliques do seu link.",
+      "dor": "Dificuldade para localizar a métrica de cliques do link.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida sobre a localização de uma informação, sem relato de perda financeira ou bloqueio total.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Gostaria de ver quantos cliques o meu link teve, não encontrei onde."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "fd749afaa3c13330",
+      "gerado_em": "2026-11-27T03:16:02+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-018",
+    "user_id": "U-059",
+    "persona_declarada": "marca",
+    "canal": "Reunião com usuário",
+    "data": "2026-07-22",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "descoberta_e_inscricao_de_creators",
+      "problema_relatado": "O usuário relata que o fluxo de aprovação de creators é difícil de encontrar.",
+      "dor": "Dificuldade para localizar a funcionalidade de aprovação na plataforma.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de um incômodo na localização de uma tela, sem perda financeira ou bloqueio total declarados.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "O fluxo de aprovação de creators é escondido.",
+        "Achei por acaso."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "daaca02f6aa699e0",
+      "gerado_em": "2026-11-27T03:16:05+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-019",
+    "user_id": "U-048",
+    "persona_declarada": "produtor",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-07-25",
+    "status": "alerta",
+    "avisos": [
+      "Persona inferida do texto (marca) difere da declarada na base (produtor). Mantida a declarada."
+    ],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "marca",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "O usuário consegue ver o valor total das vendas, mas não consegue identificar qual creator gerou o resultado.",
+      "dor": "Falta de visibilidade sobre quem trouxe os resultados das vendas.",
+      "severidade": "media",
+      "justificativa_severidade": "Gera incerteza e atrapalha o acompanhamento do desempenho, pois o usuário não sabe a origem das conversões.",
+      "impacto_possivel": "Dificuldade para avaliar quais creators são mais eficientes na divulgação.",
+      "evidencias": [
+        "Pago comissão, mas não consigo ver quem trouxe o resultado, só o total."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "844c0f603cda5804",
+      "gerado_em": "2026-11-27T03:16:07+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-020",
+    "user_id": "U-071",
+    "persona_declarada": "creator",
+    "canal": "Rede social",
+    "data": "2026-07-27",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "sugestao",
+      "persona": "indefinida",
+      "etapa_jornada": "outra_ou_indefinida",
+      "problema_relatado": null,
+      "dor": "Necessidade de reenviar documentos para alterar a foto de perfil.",
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "Trata-se de uma sugestão de melhoria sem relato de dano ou bloqueio.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "queria poder trocar a foto de perfil sem precisar enviar documento de novo"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "c653fd754a3ffe24",
+      "gerado_em": "2026-11-27T03:16:25+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-021",
+    "user_id": "U-043",
+    "persona_declarada": "produtor",
+    "canal": "Reunião com usuário",
+    "data": "2026-07-28",
+    "status": "alerta",
+    "avisos": [
+      "Persona inferida do texto (marca) difere da declarada na base (produtor). Mantida a declarada."
+    ],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "marca",
+      "etapa_jornada": "cadastro_do_produto",
+      "problema_relatado": "O usuário cadastrou um produto e tem dúvida se ele já está visível para os creators.",
+      "dor": "Incerteza sobre a visibilidade do produto recém-cadastrado.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida sem perda declarada.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Cadastrei o produto e não sei se já está visível pros creators."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "fafbdc410962e896",
+      "gerado_em": "2026-11-27T03:16:28+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-022",
+    "user_id": "U-021",
+    "persona_declarada": "creator",
+    "canal": "Reunião com usuário",
+    "data": "2026-07-30",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "O valor da comissão recebida no mês veio menor do que o calculado e a diferença não foi explicada pelo suporte.",
+      "dor": "Recebimento de valor inferior ao esperado sem justificativa.",
+      "severidade": "media",
+      "justificativa_severidade": "Gera incerteza e impede decisões, pois o usuário não sabe o motivo da diferença no pagamento.",
+      "impacto_possivel": "Falta de transparência e incerteza sobre o valor recebido.",
+      "evidencias": [
+        "A comissão do mês veio menor do que eu calculei e ninguém me explicou a diferença."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "f873685f359602f9",
+      "gerado_em": "2026-11-27T03:16:30+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-023",
+    "user_id": "U-027",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-08-01",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "creator",
+      "etapa_jornada": "descoberta_e_inscricao_de_creators",
+      "problema_relatado": "O creator se inscreveu em três produtos que não combinavam com seu público, resultando em perda de tempo.",
+      "dor": "Desalinhamento entre os produtos disponíveis e o público do creator.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalhou o trabalho e gerou perda de tempo na escolha dos produtos.",
+      "impacto_possivel": "Perda de tempo.",
+      "evidencias": [
+        "Me inscrevi em três produtos e nenhum combinou com meu público.",
+        "Perdi tempo."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "a453da7f653a8b55",
+      "gerado_em": "2026-11-27T03:16:33+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-024",
+    "user_id": "U-064",
+    "persona_declarada": "marca",
+    "canal": "Reunião com usuário",
+    "data": "2026-08-03",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "elogio",
+      "persona": "marca",
+      "etapa_jornada": "venda_e_atribuicao",
+      "problema_relatado": null,
+      "dor": null,
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": null,
+      "impacto_possivel": null,
+      "evidencias": [
+        "Ganhamos novas vendas com creators que nunca teríamos alcançado.",
+        "Muito bom."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "d02b3b4fcf323316",
+      "gerado_em": "2026-11-27T03:16:36+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-025",
+    "user_id": "U-018",
+    "persona_declarada": "creator",
+    "canal": "Rede social",
+    "data": "2026-08-05",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "O usuário relata que a data de repasse da comissão é incerta e varia a cada pagamento.",
+      "dor": "Falta de previsibilidade na data de recebimento da comissão.",
+      "severidade": "media",
+      "justificativa_severidade": "Gera incerteza que atrapalha o planejamento, mas sem perda financeira declarada.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "o repasse da comissão é uma incógnita, cada hora cai num dia"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "1a45640aaaa3e627",
+      "gerado_em": "2026-11-27T03:16:38+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-026",
+    "user_id": "U-060",
+    "persona_declarada": "produtor",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-08-08",
+    "status": "alerta",
+    "avisos": [
+      "Persona inferida do texto (marca) difere da declarada na base (produtor). Mantida a declarada."
+    ],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "marca",
+      "etapa_jornada": "descoberta_e_inscricao_de_creators",
+      "problema_relatado": "O creator relata não receber o link após a aprovação da inscrição pela marca.",
+      "dor": "Gerou um processo de vai-e-volta para resolver o envio do link.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalha o trabalho e gera retrabalho na comunicação entre marca e creator.",
+      "impacto_possivel": "Atraso no início da divulgação do produto pelo creator.",
+      "evidencias": [
+        "Aprovo inscrição e o creator diz que não recebeu o link.",
+        "Fica um vai-e-volta."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "7b81a204e3177e35",
+      "gerado_em": "2026-11-27T03:16:41+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-027",
+    "user_id": "U-046",
+    "persona_declarada": "marca",
+    "canal": "Rede social",
+    "data": "2026-08-10",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "marca",
+      "etapa_jornada": "descoberta_e_inscricao_de_creators",
+      "problema_relatado": "Dificuldade em identificar o retorno sobre o investimento dos creators devido à falta de transparência na performance.",
+      "dor": "Falta de visibilidade e clareza sobre o desempenho dos creators para tomada de decisão.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalha o trabalho e gera incerteza que impede decisões de investimento.",
+      "impacto_possivel": "Incerteza na alocação de investimentos em creators.",
+      "evidencias": [
+        "difícil saber qual creator vale o investimento, falta transparência de performance"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "4f328e755f2b55c1",
+      "gerado_em": "2026-11-27T03:16:43+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-028",
+    "user_id": "U-014",
+    "persona_declarada": "creator",
+    "canal": "Reunião com usuário",
+    "data": "2026-08-12",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "O usuário relata dificuldade para entender o painel e localizar as informações.",
+      "dor": "Dificuldade de navegação e incerteza sobre onde olhar no painel.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de um incômodo e dúvida quanto ao uso, sem perda financeira ou bloqueio total declarados.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "O painel é meio difícil de entender, não sei se estou olhando o lugar certo."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "67e9556cf8d59c9d",
+      "gerado_em": "2026-11-27T03:16:46+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-029",
+    "user_id": "U-041",
+    "persona_declarada": "marca",
+    "canal": "Ticket de suporte",
+    "data": "2026-08-14",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "marca",
+      "etapa_jornada": "cadastro_do_produto",
+      "problema_relatado": "O usuário não encontrou a opção para alterar a comissão após o cadastro do produto.",
+      "dor": "Dificuldade em localizar uma funcionalidade necessária para editar a comissão.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalha a gestão do produto, gerando incerteza ou retrabalho, sem implicar perda financeira total ou bloqueio definitivo.",
+      "impacto_possivel": "Incapacidade de ajustar a comissão do produto conforme desejado.",
+      "evidencias": [
+        "Quero mudar a comissão depois de cadastrado e não encontrei a opção."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "972fe9fedc1417ba",
+      "gerado_em": "2026-11-27T03:16:48+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-030",
+    "user_id": "U-022",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-08-18",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "indefinida",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "A venda aparece como concluída, mas o saldo disponível está zerado.",
+      "dor": "Dúvida sobre a regra de liberação do saldo.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida sobre o funcionamento da plataforma sem perda financeira declarada.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Venda aparece como concluída, mas o saldo disponível está zerado.",
+        "Preciso entender a regra."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "0496f664fa625524",
+      "gerado_em": "2026-11-27T03:16:51+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-031",
+    "user_id": "U-065",
+    "persona_declarada": "creator",
+    "canal": "Rede social",
+    "data": "2026-08-19",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "elogio",
+      "persona": "creator",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": null,
+      "dor": null,
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "Trata-se de um elogio sobre o recebimento da comissão, sem relato de dor ou problema.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "primeira comissão chegou certinha, curti demais"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "2958596acca885bb",
+      "gerado_em": "2026-11-27T03:16:53+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-032",
+    "user_id": "U-031",
+    "persona_declarada": "creator",
+    "canal": "Reunião com usuário",
+    "data": "2026-08-20",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "sugestao",
+      "persona": "creator",
+      "etapa_jornada": "descoberta_e_inscricao_de_creators",
+      "problema_relatado": "O usuário relata a ausência de uma funcionalidade de recomendação de produtos para o seu perfil.",
+      "dor": "Dificuldade em encontrar produtos adequados ao seu perfil devido à falta de recomendações.",
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "Trata-se de uma sugestão de melhoria sem relato de prejuízo financeiro ou bloqueio de uso.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Falta uma recomendação de produtos para o meu perfil."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "215377ad4f9ad172",
+      "gerado_em": "2026-11-27T03:16:56+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-033",
+    "user_id": "U-035",
+    "persona_declarada": "creator",
+    "canal": "Rede social",
+    "data": "2026-08-22",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "suporte_e_atendimento",
+      "problema_relatado": "O usuário relata que o suporte da plataforma desaparece quando necessário.",
+      "dor": "Falta de atendimento ou ausência de resposta do suporte nos momentos de maior necessidade.",
+      "severidade": "alta",
+      "justificativa_severidade": "A ausência prolongada ou falta de atendimento é classificada como alta gravidade conforme a regra para ausência de resposta.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "suporte da plataforma some quando a gente mais precisa"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "79694a57d053c30c",
+      "gerado_em": "2026-11-27T03:16:58+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-034",
+    "user_id": "U-072",
+    "persona_declarada": "marca",
+    "canal": "Ticket de suporte",
+    "data": "2026-08-25",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "sugestao",
+      "persona": "indefinida",
+      "etapa_jornada": "outra_ou_indefinida",
+      "problema_relatado": null,
+      "dor": null,
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "Trata-se de uma sugestão de funcionalidade sem relato de problema ou dor.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Vocês têm integração com Shopify?",
+        "Seria ótimo."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "f611f0fb293cd21d",
+      "gerado_em": "2026-11-27T03:17:01+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-035",
+    "user_id": "U-049",
+    "persona_declarada": "marca",
+    "canal": "Reunião com usuário",
+    "data": "2026-08-27",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "marca",
+      "etapa_jornada": "descoberta_e_inscricao_de_creators",
+      "problema_relatado": "O usuário relata dúvida sobre como identificar creators inscritos que não divulgam os produtos.",
+      "dor": "Dificuldade em saber quais creators inscritos estão de fato divulgando os produtos.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida sobre a identificação de comportamento, sem perda financeira declarada ou bloqueio total.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Alguns creators parecem só se inscrever e não divulgar. Como identifico isso?"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "8eab9201684a413d",
+      "gerado_em": "2026-11-27T03:17:03+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-036",
+    "user_id": "U-044",
+    "persona_declarada": "produtor",
+    "canal": "Rede social",
+    "data": "2026-08-29",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "cadastro_do_produto",
+      "problema_relatado": "O primeiro cadastro na plataforma demorou muito tempo devido ao excesso de etapas.",
+      "dor": "Desperdício de tempo e processo longo no primeiro cadastro.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalha o trabalho e exige muito tempo, embora não haja bloqueio total ou perda financeira declarada.",
+      "impacto_possivel": "Gera cansaço ou desmotivação no início do uso da plataforma.",
+      "evidencias": [
+        "primeiro cadastro na plataforma levou uma tarde inteira, tem muita etapa"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "4bd1520b32bcd588",
+      "gerado_em": "2026-11-27T03:17:06+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-037",
+    "user_id": "U-023",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-09-02",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "O pedido de saque ficou em análise por uma semana sem retorno.",
+      "dor": "Falta de comunicação e demora na liberação do saque.",
+      "severidade": "media",
+      "justificativa_severidade": "O atraso e a ausência de mensagens geram incerteza que impede decisões e atrapalha o recebimento.",
+      "impacto_possivel": "Espera prolongada sem informações sobre o pagamento.",
+      "evidencias": [
+        "Pedi saque e ficou 'em análise' por uma semana sem nenhuma mensagem."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "a4b574f65ed793de",
+      "gerado_em": "2026-11-27T03:17:08+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-038",
+    "user_id": "U-032",
+    "persona_declarada": "creator",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-09-05",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "descoberta_e_inscricao_de_creators",
+      "problema_relatado": "Falta de dados sobre a conversão dos produtos.",
+      "dor": "Dificuldade para escolher produtos devido à falta de informações de conversão.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalha a tomada de decisão ao escolher produtos para divulgar.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Muita opção, pouca informação sobre quanto cada produto converte."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "e3dc40f8a8c97ecb",
+      "gerado_em": "2026-11-27T03:17:11+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-039",
+    "user_id": "U-058",
+    "persona_declarada": "produtor",
+    "canal": "Rede social",
+    "data": "2026-09-07",
+    "status": "alerta",
+    "avisos": [
+      "Persona inferida do texto (marca) difere da declarada na base (produtor). Mantida a declarada."
+    ],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "marca",
+      "etapa_jornada": "descoberta_e_inscricao_de_creators",
+      "problema_relatado": "A aprovação de creators demora devido à falta de notificação de nova inscrição.",
+      "dor": "Atraso no processo de aprovação causado pela ausência de notificações.",
+      "severidade": "media",
+      "justificativa_severidade": "O atraso na aprovação atrapalha o fluxo de trabalho da marca.",
+      "impacto_possivel": "Demora na aprovação de novos creators.",
+      "evidencias": [
+        "demora pra aprovar creator porque não chega notificação de nova inscrição"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "4ec540c91d02a446",
+      "gerado_em": "2026-11-27T03:17:13+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-040",
+    "user_id": "U-036",
+    "persona_declarada": "marca",
+    "canal": "Ticket de suporte",
+    "data": "2026-09-09",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "suporte_e_atendimento",
+      "problema_relatado": "O usuário enviou vários e-mails sobre o mesmo problema de cadastro e recebeu apenas respostas padronizadas.",
+      "dor": "Frustração com o atendimento repetitivo e sem solução para o cadastro.",
+      "severidade": "media",
+      "justificativa_severidade": "Gera retrabalho e incerteza no atendimento, pois o problema de cadastro persiste após várias tentativas de contato.",
+      "impacto_possivel": "Atraso no cadastro devido à falta de suporte efetivo.",
+      "evidencias": [
+        "Terceiro e-mail sobre o mesmo problema de cadastro e a resposta é sempre um texto padrão."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "abf5a9fee73c4ebb",
+      "gerado_em": "2026-11-27T03:17:21+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-041",
+    "user_id": "U-066",
+    "persona_declarada": "produtor",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-09-11",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "elogio",
+      "persona": "indefinida",
+      "etapa_jornada": "outra_ou_indefinida",
+      "problema_relatado": null,
+      "dor": null,
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "O relato é um elogio sem menção a problemas ou dores.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Plataforma intuitiva para quem está começando a vender online."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "e30c23bda3818cbe",
+      "gerado_em": "2026-11-27T03:17:24+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-042",
+    "user_id": "U-039",
+    "persona_declarada": "marca",
+    "canal": "Ticket de suporte",
+    "data": "2026-09-12",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "marca",
+      "etapa_jornada": "cadastro_do_produto",
+      "problema_relatado": "O usuário definiu a comissão incorretamente e tem dúvida se isso afeta os creators que já se inscreveram.",
+      "dor": "Incerteza sobre o impacto da alteração da comissão em creators já inscritos.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida sem perda financeira ou bloqueio declarados no texto.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Defini a comissão errada e não sei se isso afeta quem já se inscreveu."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "1cc0896e2f24d034",
+      "gerado_em": "2026-11-27T03:17:31+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-043",
+    "user_id": "U-001",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-09-14",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "creator",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "O usuário relata incerteza sobre a ocorrência de cliques no seu link de divulgação.",
+      "dor": "Falta de visibilidade sobre o engajamento e cliques no link.",
+      "severidade": "media",
+      "justificativa_severidade": "Gera incerteza que impede decisões e o acompanhamento do desempenho.",
+      "impacto_possivel": "Impossibilidade de avaliar o resultado das divulgações.",
+      "evidencias": [
+        "Não sei se as pessoas estão clicando no meu link."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "f3bfe914cec99b9a",
+      "gerado_em": "2026-11-27T03:17:34+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-044",
+    "user_id": "U-073",
+    "persona_declarada": "creator",
+    "canal": "Reunião com usuário",
+    "data": "2026-09-14",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "outra_ou_indefinida",
+      "problema_relatado": "O aplicativo fecha sozinho no dispositivo Android antigo do usuário.",
+      "dor": "O aplicativo apresenta encerramento inesperado durante o uso.",
+      "severidade": "media",
+      "justificativa_severidade": "O problema atrapalha o uso da plataforma, gerando interrupção na experiência sem especificar perda financeira ou bloqueio total.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "O app fecha sozinho no meu Android antigo."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "145b944e6b807ac6",
+      "gerado_em": "2026-11-27T03:17:36+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-045",
+    "user_id": "U-024",
+    "persona_declarada": "creator",
+    "canal": "Reunião com usuário",
+    "data": "2026-09-16",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "creator",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "O pagamento da comissão atrasou duas vezes.",
+      "dor": "Ficar no prejuízo e não conseguir pagar a edição de vídeo por depender desse dinheiro.",
+      "severidade": "alta",
+      "justificativa_severidade": "Há prejuízo financeiro declarado e atraso recorrente em algo essencial para o trabalho do usuário.",
+      "impacto_possivel": "Incapacidade de pagar serviços de edição de vídeo.",
+      "evidencias": [
+        "Eu dependo desse dinheiro para pagar edição de vídeo.",
+        "Atrasou duas vezes e eu fiquei no prejuízo."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "069d2724e4d45cf8",
+      "gerado_em": "2026-11-27T03:17:39+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-046",
+    "user_id": "U-050",
+    "persona_declarada": "marca",
+    "canal": "Ticket de suporte",
+    "data": "2026-09-18",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "sugestao",
+      "persona": "marca",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "O usuário precisa de um relatório por creator para decidir a distribuição de bônus.",
+      "dor": null,
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "Trata-se de uma sugestão sem menção a problemas ou frustrações.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Preciso de relatório por creator para decidir a quem dar bônus."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "472222f34ec9f89e",
+      "gerado_em": "2026-11-27T03:17:41+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-047",
+    "user_id": "U-061",
+    "persona_declarada": "marca",
+    "canal": "Ticket de suporte",
+    "data": "2026-09-21",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "marca",
+      "etapa_jornada": "descoberta_e_inscricao_de_creators",
+      "problema_relatado": "Falta critério claro para aprovar ou recusar creators.",
+      "dor": "Incerteza sobre como avaliar os creators que se inscrevem.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalha o trabalho e gera incerteza que impede decisões, mas sem perda financeira declarada.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Não tenho critério claro para aprovar ou recusar creators."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "1839bb7622e64905",
+      "gerado_em": "2026-11-27T03:17:44+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-048",
+    "user_id": "U-002",
+    "persona_declarada": "creator",
+    "canal": "Reunião com usuário",
+    "data": "2026-09-22",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "creator",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "O usuário relata dificuldade em entender os resultados das divulgações no painel.",
+      "dor": "Incerteza sobre o retorno das divulgações devido à falta de clareza no painel.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalha a avaliação do trabalho e gera incerteza sobre o desempenho.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "eu não consigo entender se está dando resultado ou não."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "f0e24ee2db8f7ca6",
+      "gerado_em": "2026-11-27T03:17:46+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-049",
+    "user_id": "U-037",
+    "persona_declarada": "produtor",
+    "canal": "Reunião com usuário",
+    "data": "2026-09-25",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "suporte_e_atendimento",
+      "problema_relatado": "O suporte demora a responder e envia respostas que parecem não considerar a mensagem enviada.",
+      "dor": "Frustração com a demora e a falta de atenção do suporte ao conteúdo enviado.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalha o atendimento e gera incerteza, pois o usuário não recebe uma solução adequada.",
+      "impacto_possivel": "Dificuldade na resolução de dúvidas ou problemas na plataforma.",
+      "evidencias": [
+        "O suporte demora, e quando responde parece que não leu o que escrevi."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "d39d47bdf670acfd",
+      "gerado_em": "2026-11-27T03:17:49+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-050",
+    "user_id": "U-033",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-09-28",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "creator",
+      "etapa_jornada": "descoberta_e_inscricao_de_creators",
+      "problema_relatado": "O usuário tem dúvidas sobre a atratividade da comissão oferecida e a existência de alternativas melhores.",
+      "dor": "Incerteza sobre a rentabilidade da comissão de 10% em comparação a outros produtos.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida sem menção de perda financeira ou bloqueio no uso da plataforma.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Como sei se a comissão de 10% é boa ou se existem produtos com melhor retorno?"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "34807684fd0fd1d6",
+      "gerado_em": "2026-11-27T03:17:51+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-051",
+    "user_id": "U-067",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-09-29",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "elogio",
+      "persona": "indefinida",
+      "etapa_jornada": "suporte_e_atendimento",
+      "problema_relatado": null,
+      "dor": null,
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "Trata-se de um elogio ao suporte, sem registro de problema ou dor.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Quero agradecer ao time de suporte, resolveram meu problema rápido."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "bdde3e73e8c9d51f",
+      "gerado_em": "2026-11-27T03:17:54+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-052",
+    "user_id": "U-045",
+    "persona_declarada": "produtor",
+    "canal": "Reunião com usuário",
+    "data": "2026-09-30",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "sugestao",
+      "persona": "indefinida",
+      "etapa_jornada": "cadastro_do_produto",
+      "problema_relatado": "Falta um passo a passo do cadastro.",
+      "dor": "Precisou recorrer a um conhecido para saber como fazer o cadastro.",
+      "severidade": "baixa",
+      "justificativa_severidade": "O usuário aponta a falta de instrução sem relatar bloqueio total ou perda financeira.",
+      "impacto_possivel": "Dificuldade inicial no cadastro.",
+      "evidencias": [
+        "Falta um passo a passo do cadastro.",
+        "Tive que perguntar a um conhecido."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "3f376035a5977076",
+      "gerado_em": "2026-11-27T03:17:56+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-053",
+    "user_id": "U-019",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-10-01",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "indefinida",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "O usuário relata dúvida sobre o prazo exato entre a venda e o pagamento.",
+      "dor": "Desconhecimento do prazo para recebimento após a realização de uma venda.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida sem menção a perdas financeiras ou bloqueios.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Mesma dúvida de antes: qual o prazo exato entre a venda e o pagamento?"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "986154e158086124",
+      "gerado_em": "2026-11-27T03:17:59+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-054",
+    "user_id": "U-052",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-10-02",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "creator",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "O saldo da comissão desapareceu devido ao cancelamento de um pedido sem aviso prévio ao usuário.",
+      "dor": "Frustração por ter a comissão removida sem ser avisado sobre o cancelamento do pedido.",
+      "severidade": "media",
+      "justificativa_severidade": "A perda de valor no saldo e a falta de comunicação geram incerteza e atrapalham o acompanhamento dos ganhos.",
+      "impacto_possivel": "Falta de previsibilidade sobre os ganhos de comissão.",
+      "evidencias": [
+        "Minha comissão sumiu do saldo.",
+        "Disseram que foi cancelamento do pedido mas ninguém me avisou."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "7cd4bff0f5de300c",
+      "gerado_em": "2026-11-27T03:18:01+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-055",
+    "user_id": "U-003",
+    "persona_declarada": "creator",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-10-03",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "creator",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "O usuário tem dúvidas se o seu link está funcionando e se a ausência de registros é normal.",
+      "dor": "Incerteza sobre o funcionamento do link e falta de feedback visual das postagens.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida e incômodo inicial sem perda financeira declarada.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Não sei se meu link está funcionando.",
+        "Postei ontem e não aparece nada, nem sei se é normal."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "c19007c49be26dc4",
+      "gerado_em": "2026-11-27T03:18:09+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-056",
+    "user_id": "U-004",
+    "persona_declarada": "creator",
+    "canal": "Rede social",
+    "data": "2026-10-05",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "creator",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "O usuário acha o painel de cliques confuso e não consegue identificar qual post gerou visitas.",
+      "dor": "Dificuldade para rastrear a origem dos cliques e avaliar o desempenho das publicações.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalha a análise dos resultados do trabalho, gerando incerteza sobre a eficácia dos posts.",
+      "impacto_possivel": "Incapacidade de saber qual post trouxe pessoas.",
+      "evidencias": [
+        "alguém mais acha confuso o painel de cliques da plataforma?",
+        "já postei 3x e não sei dizer qual post trouxe gente"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "4d35eec0727ef74d",
+      "gerado_em": "2026-11-27T03:18:12+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-057",
+    "user_id": "U-074",
+    "persona_declarada": "produtor",
+    "canal": "Ticket de suporte",
+    "data": "2026-10-06",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "indefinida",
+      "etapa_jornada": "outra_ou_indefinida",
+      "problema_relatado": "O usuário tem dúvidas sobre a existência da função de emitir nota fiscal pelo sistema.",
+      "dor": "Desconhecimento sobre a disponibilidade da funcionalidade de emissão de nota fiscal.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida pontual sem relato de perda financeira ou bloqueio.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Preciso emitir nota fiscal pelo sistema, não sei se existe essa função."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "92e68b04e58505da",
+      "gerado_em": "2026-11-27T03:18:30+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-058",
+    "user_id": "U-005",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-10-08",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "creator",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "O usuário relata que não entende a relação entre os cliques e as vendas nos resultados de sua divulgação.",
+      "dor": "Dificuldade em compreender as métricas e a relação entre cliques e vendas.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida sobre a interpretação de dados, sem menção a perda financeira ou bloqueio.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Não entendo os resultados da minha divulgação.",
+        "Aparece um número de cliques e outro de vendas, mas não sei como se relacionam."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "f77c6979338d6c88",
+      "gerado_em": "2026-11-27T03:18:32+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-059",
+    "user_id": "U-047",
+    "persona_declarada": "marca",
+    "canal": "Reunião com usuário",
+    "data": "2026-10-09",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "marca",
+      "etapa_jornada": "descoberta_e_inscricao_de_creators",
+      "problema_relatado": "O usuário não consegue ver o perfil do público dos creators antes de realizar a aprovação.",
+      "dor": "Falta de visibilidade sobre o público do creator no momento da aprovação.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalha a tomada de decisão ao impedir a avaliação prévia dos creators que se inscrevem.",
+      "impacto_possivel": "Incerteza na escolha e aprovação de creators para a divulgação de produtos.",
+      "evidencias": [
+        "Não tenho visão do perfil do público dos creators antes de aprová-los."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "ad909896b01540f5",
+      "gerado_em": "2026-11-27T03:18:35+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-060",
+    "user_id": "U-015",
+    "persona_declarada": "creator",
+    "canal": "Reunião com usuário",
+    "data": "2026-10-10",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "elogio",
+      "persona": "indefinida",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": null,
+      "dor": null,
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "O relato é um elogio ao painel de cliques, sem nenhuma dor ou problema relatado.",
+      "impacto_possivel": "Facilidade em visualizar o que rende mais no painel.",
+      "evidencias": [
+        "Pra mim o painel de cliques é bem claro, uso toda semana e consigo ver o que rende mais."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "bba105011b294d7d",
+      "gerado_em": "2026-11-27T03:18:38+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-061",
+    "user_id": "U-053",
+    "persona_declarada": "creator",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-10-10",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "creator",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "A venda foi estornada e a comissão foi descontada sem explicação.",
+      "dor": "Perda financeira decorrente de estorno de venda e desconto de comissão sem justificativa.",
+      "severidade": "alta",
+      "justificativa_severidade": "O usuário declarou perda financeira explícita decorrente de uma comissão descontada.",
+      "impacto_possivel": "Perda de dinheiro de uma divulgação realizada.",
+      "evidencias": [
+        "Venda estornada e a comissão foi descontada sem explicação.",
+        "Perdi dinheiro de uma divulgação que fiz de verdade."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "6847bce01eea2d98",
+      "gerado_em": "2026-11-27T03:18:40+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-062",
+    "user_id": "U-006",
+    "persona_declarada": "creator",
+    "canal": "Reunião com usuário",
+    "data": "2026-10-11",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "creator",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "O usuário relata falta de visibilidade sobre cliques ou acessos no link divulgado no WhatsApp.",
+      "dor": "Incerteza sobre o engajamento ou cliques no link compartilhado.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalha o trabalho e gera incerteza ao deixar o usuário sem saber se houve visualização.",
+      "impacto_possivel": "Falta de controle sobre a eficácia da divulgação nos grupos.",
+      "evidencias": [
+        "Quando eu mando o link no grupo do WhatsApp eu fico no escuro.",
+        "Não tem como saber se alguém abriu."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "7f68eb742067488c",
+      "gerado_em": "2026-11-27T03:18:43+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-063",
+    "user_id": "U-028",
+    "persona_declarada": "creator",
+    "canal": "Rede social",
+    "data": "2026-10-12",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "sugestao",
+      "persona": "indefinida",
+      "etapa_jornada": "descoberta_e_inscricao_de_creators",
+      "problema_relatado": "O catálogo de produtos carece de filtros adequados para a busca.",
+      "dor": "Desperdício de tempo na busca por produtos devido à falta de filtros eficientes.",
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "Trata-se de uma sugestão de melhoria acompanhada de um incômodo sem perda financeira ou bloqueio total declarados.",
+      "impacto_possivel": "Perda de tempo na execução das tarefas na plataforma.",
+      "evidencias": [
+        "catálogo de produtos precisa de filtros decentes, perco horas procurando"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "8d5bb949b748025e",
+      "gerado_em": "2026-11-27T03:18:46+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-064",
+    "user_id": "U-025",
+    "persona_declarada": "creator",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-10-13",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "O usuário relata que o saque é demorado e não possui previsão.",
+      "dor": "Espera prolongada para retirada de fundos sem transparência sobre o prazo.",
+      "severidade": "alta",
+      "justificativa_severidade": "O usuário declara intenção explícita de abandonar a plataforma devido à demora no saque.",
+      "impacto_possivel": "Abandono da plataforma.",
+      "evidencias": [
+        "Saque demorado e sem previsão.",
+        "Já cogitei sair da plataforma."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "708d139b8f553c99",
+      "gerado_em": "2026-11-27T03:18:48+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-065",
+    "user_id": "U-007",
+    "persona_declarada": "creator",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-10-14",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "sugestao",
+      "persona": "creator",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "Falta de dados para acompanhar o desempenho dos links.",
+      "dor": "Ficar sem saber o que funcionou devido à falta de dados.",
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "Trata-se de uma sugestão de melhoria e relato de falta de dados, sem gravidade de bloqueio ou perda financeira declarada.",
+      "impacto_possivel": "O usuário fica sem saber o que funcionou.",
+      "evidencias": [
+        "App bom, mas faltam dados de acompanhamento dos meus links.",
+        "Fico sem saber o que funcionou."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "259cf478b4c1f031",
+      "gerado_em": "2026-11-27T03:18:53+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-066",
+    "user_id": "U-062",
+    "persona_declarada": "produtor",
+    "canal": "Reunião com usuário",
+    "data": "2026-10-14",
+    "status": "alerta",
+    "avisos": [
+      "Persona inferida do texto (marca) difere da declarada na base (produtor). Mantida a declarada."
+    ],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "marca",
+      "etapa_jornada": "descoberta_e_inscricao_de_creators",
+      "problema_relatado": "A demora para visualizar as inscrições dos creators resultou na perda de bons parceiros.",
+      "dor": "Demora para ver inscrições e perda de bons creators.",
+      "severidade": "alta",
+      "justificativa_severidade": "Houve perda concreta de creators bons devido à demora na verificação.",
+      "impacto_possivel": "Perda de creators bons para divulgação.",
+      "evidencias": [
+        "Perdi creators bons porque demorei a ver a inscrição deles."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "f900177b36415883",
+      "gerado_em": "2026-11-27T03:18:57+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-067",
+    "user_id": "U-054",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-10-15",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "O usuário relata que o status da comissão mudou de aprovada para pendente.",
+      "dor": "Frustração e confusão com a mudança inesperada no status da comissão.",
+      "severidade": "media",
+      "justificativa_severidade": "Gera incerteza sobre o recebimento da comissão e atrapalha o acompanhamento financeiro.",
+      "impacto_possivel": "Incerteza sobre o pagamento da comissão.",
+      "evidencias": [
+        "Não entendo por que a comissão que estava 'aprovada' voltou para 'pendente'."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "16ea9616cd063b53",
+      "gerado_em": "2026-11-27T03:19:00+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-068",
+    "user_id": "U-042",
+    "persona_declarada": "produtor",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-10-16",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "indefinida",
+      "etapa_jornada": "cadastro_do_produto",
+      "problema_relatado": "O usuário relata incerteza sobre a conclusão do cadastro do produto.",
+      "dor": "Falta de confirmação sobre o status do cadastro.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida sem perda financeira ou bloqueio total declarados.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Ainda tenho dúvida se o cadastro do produto foi concluído; não recebi confirmação."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "6a3f6dc9f915cdcb",
+      "gerado_em": "2026-11-27T03:19:04+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-069",
+    "user_id": "U-008",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-10-17",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "creator",
+      "etapa_jornada": "geracao_e_divulgacao_do_link",
+      "problema_relatado": "O usuário tem dúvidas se o link gerado está ativo porque o painel continua zerado mesmo após o clique.",
+      "dor": "Incerteza sobre o funcionamento do link gerado e divergência com o painel.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida com incerteza, sem relato de perda financeira declarada ou bloqueio total.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Minha dúvida é se o link que gerei está ativo.",
+        "Cliquei nele e abriu, mas no painel continua zerado."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "d22951ff8b582ad7",
+      "gerado_em": "2026-11-27T03:19:07+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-070",
+    "user_id": "U-001",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-10-19",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "creator",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "O usuário não sabe de qual rede social vieram os cliques porque as informações aparecem consolidadas.",
+      "dor": "Dificuldade para identificar a origem exata do tráfego entre diferentes redes sociais.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida sobre funcionalidade sem perda financeira ou bloqueio declarados.",
+      "impacto_possivel": "Impossibilidade de saber qual rede social gera mais cliques.",
+      "evidencias": [
+        "como eu sei de qual rede veio o clique?",
+        "Tenho link no Instagram e no TikTok e vejo tudo junto."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "e4b328ffc7353f1c",
+      "gerado_em": "2026-11-27T03:19:46+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-071",
+    "user_id": "U-034",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-10-20",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "suporte_e_atendimento",
+      "problema_relatado": "O chamado aberto pelo usuário segue sem resposta após nove dias.",
+      "dor": "Espera prolongada e falta de retorno da equipe de atendimento.",
+      "severidade": "alta",
+      "justificativa_severidade": "Há ausência de resposta prolongada por nove dias.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Segue sem resposta o chamado que abri há 9 dias."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "983891fad81c488d",
+      "gerado_em": "2026-11-27T03:19:48+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-072",
+    "user_id": "U-009",
+    "persona_declarada": "creator",
+    "canal": "Rede social",
+    "data": "2026-10-21",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "creator",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "O painel exibe zero visualizações ou cliques após cinco dias da postagem do link.",
+      "dor": "Incerteza sobre o funcionamento do link ou se houve cliques reais.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida com incerteza, sem relato de perda financeira ou bloqueio total.",
+      "impacto_possivel": "Dúvida sobre a eficácia da divulgação ou possível erro no procedimento.",
+      "evidencias": [
+        "Postei o link do produto faz 5 dias e o painel mostra 0.",
+        "Será que ninguém clicou ou eu fiz algo errado?"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "31a0fbd797b51c06",
+      "gerado_em": "2026-11-27T03:19:51+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-073",
+    "user_id": "U-068",
+    "persona_declarada": "marca",
+    "canal": "Reunião com usuário",
+    "data": "2026-10-22",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "elogio",
+      "persona": "indefinida",
+      "etapa_jornada": "cadastro_do_produto",
+      "problema_relatado": null,
+      "dor": null,
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": null,
+      "impacto_possivel": null,
+      "evidencias": [
+        "A possibilidade de definir comissão por produto é um diferencial."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "70fc958853249cab",
+      "gerado_em": "2026-11-27T03:19:53+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-074",
+    "user_id": "U-055",
+    "persona_declarada": "creator",
+    "canal": "Rede social",
+    "data": "2026-10-23",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "creator",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "O usuário teve a comissão descontada devido a uma devolução sem receber aviso prévio.",
+      "dor": "Desconto na comissão sem aviso prévio.",
+      "severidade": "media",
+      "justificativa_severidade": "O usuário relata injustiça por perder a comissão sem ser informado, gerando incerteza e retrabalho para entender as finanças.",
+      "impacto_possivel": "Perda de receita sem conhecimento prévio do motivo.",
+      "evidencias": [
+        "comissão descontada por devolução e a gente nem é avisado, muito injusto"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "3511f95e908a2ad2",
+      "gerado_em": "2026-11-27T03:19:56+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-075",
+    "user_id": "U-010",
+    "persona_declarada": "creator",
+    "canal": "Reunião com usuário",
+    "data": "2026-10-24",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "sugestao",
+      "persona": "indefinida",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "O usuário relata a falta de um relatório simples de visualizações, cliques e compras.",
+      "dor": "Necessidade de juntar os dados de cabeça devido à ausência de um relatório simples.",
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "Trata-se de uma sugestão de melhoria, sem relato de bloqueio total ou perda financeira.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Eu queria um relatório simples: quantas pessoas viram, quantas clicaram, quantas compraram.",
+        "Hoje eu junto tudo de cabeça."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "cd8a797727c03dfe",
+      "gerado_em": "2026-11-27T03:19:59+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-076",
+    "user_id": "U-051",
+    "persona_declarada": "marca",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-10-26",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "sugestao",
+      "persona": "indefinida",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": null,
+      "dor": null,
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "O relato é uma sugestão de melhoria sem descrição de problema ou dor.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Falta comparar o desempenho entre creators lado a lado."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "6d848c93e23361ea",
+      "gerado_em": "2026-11-27T03:20:01+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-077",
+    "user_id": "U-016",
+    "persona_declarada": "creator",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-10-27",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "elogio",
+      "persona": "indefinida",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": null,
+      "dor": null,
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "O relato é um elogio sobre o painel de acompanhamento, sem indicar problemas ou dificuldades.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Acompanho meus links sem dificuldade, o painel mostra tudo que eu preciso."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "9075c3f9bbd2f5fb",
+      "gerado_em": "2026-11-27T03:20:04+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-078",
+    "user_id": "U-011",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-10-28",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "indefinida",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "O usuário relata dúvida sobre a frequência de atualização dos números no painel.",
+      "dor": "Incerteza sobre a atualização dos dados do painel.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida sobre o funcionamento do painel sem menção de perda financeira ou bloqueio.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Os números do painel atualizam quando?",
+        "Às vezes olho de manhã e à noite e parece parado."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "db98490471b43462",
+      "gerado_em": "2026-11-27T03:20:06+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-079",
+    "user_id": "U-052",
+    "persona_declarada": "creator",
+    "canal": "Reunião com usuário",
+    "data": "2026-10-29",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "creator",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "O usuário tem dúvidas sobre as regras de cancelamento de vendas e o impacto no recebimento da comissão.",
+      "dor": "Incerteza sobre o prazo e as condições que afetam a comissão devido a cancelamentos.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida sem menção de perda financeira efetiva ou bloqueio.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Preciso saber quando uma venda pode ser cancelada e quanto tempo isso afeta minha comissão."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "8c7080cc0658b78c",
+      "gerado_em": "2026-11-27T03:20:09+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-080",
+    "user_id": "U-026",
+    "persona_declarada": "creator",
+    "canal": "Rede social",
+    "data": "2026-10-30",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "O usuário relata que a comissão está chegando em dia diferente do combinado.",
+      "dor": "Incerteza sobre a mudança na regra de pagamento da comissão.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalha a previsibilidade financeira e gera incerteza sobre as regras.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "comissão chegando em dia diferente do combinado, alguém sabe se mudou a regra?"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "4122e5c40189add0",
+      "gerado_em": "2026-11-27T03:20:12+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-081",
+    "user_id": "U-075",
+    "persona_declarada": "creator",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-10-31",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "sugestao",
+      "persona": "indefinida",
+      "etapa_jornada": "outra_ou_indefinida",
+      "problema_relatado": null,
+      "dor": null,
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "Trata-se de uma sugestão de melhoria sem relato de dor ou prejuízo.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Poderiam ter versão em inglês."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "c2c628588bde15d7",
+      "gerado_em": "2026-11-27T03:20:14+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-082",
+    "user_id": "U-059",
+    "persona_declarada": "marca",
+    "canal": "Ticket de suporte",
+    "data": "2026-11-01",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "sugestao",
+      "persona": "marca",
+      "etapa_jornada": "descoberta_e_inscricao_de_creators",
+      "problema_relatado": null,
+      "dor": null,
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "Trata-se de uma sugestão de nova funcionalidade sem relato de problema ou dor.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Preciso de alerta quando chega nova inscrição."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "d7fe4442fcae0461",
+      "gerado_em": "2026-11-27T03:20:17+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-083",
+    "user_id": "U-012",
+    "persona_declarada": "creator",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-11-02",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "creator",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "O usuário relata que não é possível comparar o desempenho de diferentes produtos divulgados porque as informações ficam misturadas.",
+      "dor": "Dificuldade em analisar e separar o desempenho de produtos diferentes.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalha o trabalho de análise dos resultados sem gerar um bloqueio total.",
+      "impacto_possivel": "Falta de clareza na análise de desempenho dos produtos divulgados.",
+      "evidencias": [
+        "Não consigo comparar o desempenho de um produto com outro que eu divulgo.",
+        "Tudo fica misturado."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "a2545001065338cf",
+      "gerado_em": "2026-11-27T03:20:19+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-084",
+    "user_id": "U-040",
+    "persona_declarada": "marca",
+    "canal": "Ticket de suporte",
+    "data": "2026-11-03",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "Os termos de comissão utilizam uma linguagem jurídica de difícil compreensão.",
+      "dor": "Dificuldade para entender os termos de comissão devido ao uso de linguagem jurídica.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalha a compreensão das regras de comissão, gerando incerteza para o usuário.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Os termos de comissão estão em linguagem jurídica que ninguém entende."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "d462df2daf22492b",
+      "gerado_em": "2026-11-27T03:20:27+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-085",
+    "user_id": "U-017",
+    "persona_declarada": "creator",
+    "canal": "Rede social",
+    "data": "2026-11-04",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "sugestao",
+      "persona": "indefinida",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": null,
+      "dor": null,
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "O relato é uma sugestão de melhoria visual sem relato de dor ou perda.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Achei fácil ver minhas vendas por link.",
+        "Só queria mais gráficos bonitos, mas entendo tudo."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "b40f36c02e067818",
+      "gerado_em": "2026-11-27T03:20:30+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-086",
+    "user_id": "U-056",
+    "persona_declarada": "marca",
+    "canal": "Ticket de suporte",
+    "data": "2026-11-05",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "marca",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "O usuário relata que os creators reclamam de comissão revertida após devolução e ele não consegue explicar o ocorrido.",
+      "dor": "Falta de clareza sobre o motivo da reversão de comissões após devoluções e reclamações dos creators.",
+      "severidade": "media",
+      "justificativa_severidade": "Gera incerteza e retrabalho para lidar com as reclamações dos creators, sem conseguir explicar a situação.",
+      "impacto_possivel": "Descontentamento dos creators com a marca.",
+      "evidencias": [
+        "Meus creators reclamam de comissão revertida após devolução, e eu não consigo explicar o que ocorreu."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "eae535d66b21fe3c",
+      "gerado_em": "2026-11-27T03:20:38+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-087",
+    "user_id": "U-003",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-11-06",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "creator",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "O painel exibe poucas informações sobre o interesse do público.",
+      "dor": "Dificuldade em saber se o público está interessado devido à falta de dados no painel.",
+      "severidade": "media",
+      "justificativa_severidade": "A falta de informações no painel atrapalha a análise de desempenho e gera incerteza.",
+      "impacto_possivel": "Incapacidade de avaliar o interesse do público.",
+      "evidencias": [
+        "Ainda não sei dizer se meu público está interessado.",
+        "O painel me mostra poucas informações."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "34d62d7ad67b1b77",
+      "gerado_em": "2026-11-27T03:20:41+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-088",
+    "user_id": "U-038",
+    "persona_declarada": "creator",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-11-07",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "suporte_e_atendimento",
+      "problema_relatado": "O usuário relata que o atendimento foi fraco e que precisou repetir a sua dúvida três vezes.",
+      "dor": "Frustração com a qualidade do atendimento e necessidade de repetição da dúvida.",
+      "severidade": "media",
+      "justificativa_severidade": "Gera retrabalho e insatisfação com o suporte, mas não há perda financeira declarada.",
+      "impacto_possivel": "Retrabalho no atendimento ao usuário.",
+      "evidencias": [
+        "Atendimento fraco.",
+        "Precisei repetir minha dúvida três vezes."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "99b57d826180d9d6",
+      "gerado_em": "2026-11-27T03:20:44+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-089",
+    "user_id": "U-063",
+    "persona_declarada": "creator",
+    "canal": "Rede social",
+    "data": "2026-11-08",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "elogio",
+      "persona": "creator",
+      "etapa_jornada": "outra_ou_indefinida",
+      "problema_relatado": null,
+      "dor": null,
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": null,
+      "impacto_possivel": null,
+      "evidencias": [
+        "recomendo a YouShop pra quem quer monetizar a audiência"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "ac1fbea17c0da772",
+      "gerado_em": "2026-11-27T03:20:47+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-090",
+    "user_id": "U-005",
+    "persona_declarada": "creator",
+    "canal": "Rede social",
+    "data": "2026-11-09",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "Dificuldade em avaliar o retorno da divulgação sem o uso de planilhas externas.",
+      "dor": "Necessidade de realizar trabalho manual externo para acompanhar os resultados.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalha o trabalho e gera retrabalho ao exigir o uso de planilhas externas.",
+      "impacto_possivel": "Retrabalho para mensurar os resultados da divulgação.",
+      "evidencias": [
+        "difícil saber se a divulgação valeu a pena sem sair planilhando por fora"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "0d0b4cb89cbb22b7",
+      "gerado_em": "2026-11-27T03:20:50+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-091",
+    "user_id": "U-020",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-11-10",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "O usuário relata que não é possível verificar o cálculo da comissão, apenas o valor final.",
+      "dor": "Falta de transparência ou detalhamento sobre como o valor da comissão é calculado.",
+      "severidade": "media",
+      "justificativa_severidade": "Gera incerteza e impede que o usuário entenda a origem do valor recebido.",
+      "impacto_possivel": "Incerteza sobre a exatidão dos valores recebidos.",
+      "evidencias": [
+        "Não tenho como conferir como a comissão foi calculada, só vejo o valor final."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "9f80513c8d643064",
+      "gerado_em": "2026-11-27T03:20:52+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-092",
+    "user_id": "U-048",
+    "persona_declarada": "produtor",
+    "canal": "Ticket de suporte",
+    "data": "2026-11-11",
+    "status": "alerta",
+    "avisos": [
+      "Persona inferida do texto (marca) difere da declarada na base (produtor). Mantida a declarada."
+    ],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "marca",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "O usuário relata que não é possível saber se uma venda veio de um creator ou foi coincidência.",
+      "dor": "Incerteza sobre a origem das vendas e a eficácia da divulgação dos creators.",
+      "severidade": "media",
+      "justificativa_severidade": "Gera incerteza que impede decisões, pois o usuário não consegue avaliar o resultado do trabalho.",
+      "impacto_possivel": "Incapacidade de mensurar o retorno das vendas trazidas por creators.",
+      "evidencias": [
+        "Quero saber se um creator trouxe venda mesmo ou foi coincidência, não dá pra ver."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "75169637d8584f46",
+      "gerado_em": "2026-11-27T03:20:56+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-093",
+    "user_id": "U-002",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-11-12",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "duvida",
+      "persona": "indefinida",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "O usuário relata falta de clareza nos termos do painel de desempenho.",
+      "dor": "Dificuldade para interpretar as métricas e termos exibidos no painel.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Trata-se de uma dúvida sobre termos sem menção a perda financeira ou bloqueio de uso.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Preciso de ajuda para interpretar o painel de desempenho, os termos não são claros pra mim (o que é 'clique único'?)."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "85229272f2c3d075",
+      "gerado_em": "2026-11-27T03:20:58+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-094",
+    "user_id": "U-057",
+    "persona_declarada": "creator",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-11-13",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "venda_e_atribuicao",
+      "problema_relatado": "O status da venda é alterado automaticamente sem que o motivo seja exibido.",
+      "dor": "Falta de visibilidade sobre a razão da mudança de status da venda.",
+      "severidade": "media",
+      "justificativa_severidade": "Gera incerteza e impede o entendimento do que está acontecendo com as vendas.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Status da venda muda sozinho e não aparece o motivo."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "eea1e077fcf7ff9c",
+      "gerado_em": "2026-11-27T03:21:01+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-095",
+    "user_id": "U-069",
+    "persona_declarada": "creator",
+    "canal": "Avaliação na loja de apps",
+    "data": "2026-11-14",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "elogio",
+      "persona": "indefinida",
+      "etapa_jornada": "outra_ou_indefinida",
+      "problema_relatado": null,
+      "dor": null,
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": null,
+      "impacto_possivel": null,
+      "evidencias": [
+        "Interface limpa e rápida, nota 5."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "6625a38a5c5e10c9",
+      "gerado_em": "2026-11-27T03:21:04+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-096",
+    "user_id": "U-004",
+    "persona_declarada": "creator",
+    "canal": "Reunião com usuário",
+    "data": "2026-11-15",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "creator",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": "O usuário relata que não consegue vincular cada vídeo produzido aos seus respectivos resultados.",
+      "dor": "Dificuldade em identificar quais vídeos geram resultados, dependendo de adivinhação para definir o que repetir.",
+      "severidade": "media",
+      "justificativa_severidade": "Atrapalha o trabalho e gera incerteza nas decisões de produção de conteúdo, mas não há perda financeira declarada.",
+      "impacto_possivel": "O usuário fica sem saber o que repetir em sua estratégia de conteúdo.",
+      "evidencias": [
+        "Eu faço vários vídeos por semana e não consigo ligar cada vídeo ao resultado.",
+        "Fico adivinhando o que repetir."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "d655c8e8303100cf",
+      "gerado_em": "2026-11-27T03:21:06+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-097",
+    "user_id": "U-076",
+    "persona_declarada": "marca",
+    "canal": "Rede social",
+    "data": "2026-11-16",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "outro",
+      "persona": "indefinida",
+      "etapa_jornada": "outra_ou_indefinida",
+      "problema_relatado": "O usuário relata que está avaliando se vai continuar usando a plataforma.",
+      "dor": "Incerteza quanto ao uso contínuo da plataforma.",
+      "severidade": "baixa",
+      "justificativa_severidade": "Há dúvida sobre a continuidade do uso, mas sem perda financeira declarada ou bloqueio total.",
+      "impacto_possivel": "Possível abandono da plataforma.",
+      "evidencias": [
+        "sinceramente nem sei se vou continuar usando, ainda avaliando"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "bae917e77abc2dab",
+      "gerado_em": "2026-11-27T03:21:09+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-098",
+    "user_id": "U-023",
+    "persona_declarada": "creator",
+    "canal": "Reunião com usuário",
+    "data": "2026-11-18",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "sugestao",
+      "persona": "indefinida",
+      "etapa_jornada": "acompanhamento_de_desempenho",
+      "problema_relatado": null,
+      "dor": null,
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "O relato é uma sugestão de funcionalidade sem descrição de problema ou dor.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Gostaria de um extrato que mostrasse venda por venda com o valor da comissão."
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "bc83e5a97ca26ff2",
+      "gerado_em": "2026-11-27T03:21:11+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-099",
+    "user_id": "U-053",
+    "persona_declarada": "creator",
+    "canal": "Ticket de suporte",
+    "data": "2026-11-19",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "problema",
+      "persona": "indefinida",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "O usuário relata que houve um desconto na comissão da venda de outubro e que permanece sem resposta.",
+      "dor": "Desconto na comissão sem justificativa e falta de resposta da plataforma.",
+      "severidade": "media",
+      "justificativa_severidade": "Gera incerteza sobre os ganhos e falta de retorno da plataforma.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "Segue sem resposta: por que descontaram a comissão da venda de outubro?"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "34b8bfce4794395f",
+      "gerado_em": "2026-11-27T03:21:14+00:00"
+    }
+  },
+  {
+    "feedback_id": "FB-100",
+    "user_id": "U-021",
+    "persona_declarada": "creator",
+    "canal": "Rede social",
+    "data": "2026-11-20",
+    "status": "ok",
+    "avisos": [],
+    "erros_validacao": [],
+    "extracao": {
+      "tipo_relato": "sugestao",
+      "persona": "indefinida",
+      "etapa_jornada": "comissao_e_pagamento",
+      "problema_relatado": "O usuário relata a falta de exibição da data de pagamento da comissão na tela.",
+      "dor": "Falta de previsibilidade sobre quando receberá a comissão.",
+      "severidade": "nao_aplicavel",
+      "justificativa_severidade": "Trata-se de uma sugestão de melhoria sem relato de erro ou perda financeira.",
+      "impacto_possivel": null,
+      "evidencias": [
+        "dá pra mostrar na tela quando a comissão vai cair? seria o mínimo"
+      ]
+    },
+    "meta": {
+      "modelo": "gemini-3.5-flash-lite",
+      "versao_prompt": "extracao-v1",
+      "chave": "c705d0e6acefc867",
+      "gerado_em": "2026-11-27T03:21:16+00:00"
+    }
+  }
+]
