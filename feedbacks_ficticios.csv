@@ -1,0 +1,101 @@
+feedback_id,user_id,persona,canal,data,texto,dados_ficticios
+FB-001,U-027,creator,Reunião com usuário,2026-06-05,Não sei qual produto vale a pena divulgar. A lista é enorme e sem critério.,sim
+FB-002,U-039,marca,Reunião com usuário,2026-06-08,Cadastrar o produto foi confuso. Não ficou claro onde defino a comissão dos creators.,sim
+FB-003,U-018,creator,Ticket de suporte,2026-06-10,Minha venda aprovou há 12 dias e a comissão ainda não caiu. Quando vou receber?,sim
+FB-004,U-046,marca,Reunião com usuário,2026-06-15,Tenho 40 creators inscritos e não sei quais realmente vendem.,sim
+FB-005,U-070,creator,Avaliação na loja de apps,2026-06-18,Podia ter modo escuro no app.,sim
+FB-006,U-028,creator,Avaliação na loja de apps,2026-06-20,Difícil achar produtos do meu nicho de beleza. Tenho que rolar a lista inteira.,sim
+FB-007,U-042,produtor,Ticket de suporte,2026-06-22,Não sei qual percentual de comissão é razoável oferecer. Faltou orientação.,sim
+FB-008,U-019,creator,Ticket de suporte,2026-06-25,Não entendi o prazo de liberação da comissão. Tem dia certo pra cair?,sim
+FB-009,U-058,produtor,Ticket de suporte,2026-07-02,Creators se inscreveram há dias e eu não sei onde aprovar.,sim
+FB-010,U-029,creator,Ticket de suporte,2026-07-03,"Existe filtro por categoria? Não achei, só vejo tudo misturado.",sim
+FB-011,U-063,creator,Avaliação na loja de apps,2026-07-04,Adorei poder divulgar produtos sem estoque. Fácil de começar.,sim
+FB-012,U-047,marca,Ticket de suporte,2026-07-06,Gostaria de um ranking de creators por vendas geradas.,sim
+FB-013,U-020,creator,Avaliação na loja de apps,2026-07-08,"Gosto da ideia, mas o dinheiro demora demais a liberar. Fica difícil planejar.",sim
+FB-014,U-040,marca,Avaliação na loja de apps,2026-07-10,O formulário de cadastro tem muitos campos e não explica pra que serve cada um.,sim
+FB-015,U-034,creator,Avaliação na loja de apps,2026-07-12,Abri chamado e ninguém respondeu em 5 dias.,sim
+FB-016,U-030,creator,Rede social,2026-07-15,queria saber quais produtos estão vendendo mais antes de me inscrever,sim
+FB-017,U-013,creator,Ticket de suporte,2026-07-20,"Gostaria de ver quantos cliques o meu link teve, não encontrei onde.",sim
+FB-018,U-059,marca,Reunião com usuário,2026-07-22,O fluxo de aprovação de creators é escondido. Achei por acaso.,sim
+FB-019,U-048,produtor,Avaliação na loja de apps,2026-07-25,"Pago comissão, mas não consigo ver quem trouxe o resultado, só o total.",sim
+FB-020,U-071,creator,Rede social,2026-07-27,queria poder trocar a foto de perfil sem precisar enviar documento de novo,sim
+FB-021,U-043,produtor,Reunião com usuário,2026-07-28,Cadastrei o produto e não sei se já está visível pros creators.,sim
+FB-022,U-021,creator,Reunião com usuário,2026-07-30,A comissão do mês veio menor do que eu calculei e ninguém me explicou a diferença.,sim
+FB-023,U-027,creator,Ticket de suporte,2026-08-01,Me inscrevi em três produtos e nenhum combinou com meu público. Perdi tempo.,sim
+FB-024,U-064,marca,Reunião com usuário,2026-08-03,Ganhamos novas vendas com creators que nunca teríamos alcançado. Muito bom.,sim
+FB-025,U-018,creator,Rede social,2026-08-05,"plataforma boa mas o repasse da comissão é uma incógnita, cada hora cai num dia",sim
+FB-026,U-060,produtor,Avaliação na loja de apps,2026-08-08,Aprovo inscrição e o creator diz que não recebeu o link. Fica um vai-e-volta.,sim
+FB-027,U-046,marca,Rede social,2026-08-10,"difícil saber qual creator vale o investimento, falta transparência de performance",sim
+FB-028,U-014,creator,Reunião com usuário,2026-08-12,"O painel é meio difícil de entender, não sei se estou olhando o lugar certo.",sim
+FB-029,U-041,marca,Ticket de suporte,2026-08-14,Quero mudar a comissão depois de cadastrado e não encontrei a opção.,sim
+FB-030,U-022,creator,Ticket de suporte,2026-08-18,"Venda aparece como concluída, mas o saldo disponível está zerado. Preciso entender a regra.",sim
+FB-031,U-065,creator,Rede social,2026-08-19,"primeira comissão chegou certinha, curti demais",sim
+FB-032,U-031,creator,Reunião com usuário,2026-08-20,Falta uma recomendação de produtos para o meu perfil.,sim
+FB-033,U-035,creator,Rede social,2026-08-22,suporte da plataforma some quando a gente mais precisa,sim
+FB-034,U-072,marca,Ticket de suporte,2026-08-25,Vocês têm integração com Shopify? Seria ótimo.,sim
+FB-035,U-049,marca,Reunião com usuário,2026-08-27,Alguns creators parecem só se inscrever e não divulgar. Como identifico isso?,sim
+FB-036,U-044,produtor,Rede social,2026-08-29,"primeiro cadastro na plataforma levou uma tarde inteira, tem muita etapa",sim
+FB-037,U-023,creator,Ticket de suporte,2026-09-02,Pedi saque e ficou 'em análise' por uma semana sem nenhuma mensagem.,sim
+FB-038,U-032,creator,Avaliação na loja de apps,2026-09-05,"Muita opção, pouca informação sobre quanto cada produto converte.",sim
+FB-039,U-058,produtor,Rede social,2026-09-07,demora pra aprovar creator porque não chega notificação de nova inscrição,sim
+FB-040,U-036,marca,Ticket de suporte,2026-09-09,Terceiro e-mail sobre o mesmo problema de cadastro e a resposta é sempre um texto padrão.,sim
+FB-041,U-066,produtor,Avaliação na loja de apps,2026-09-11,Plataforma intuitiva para quem está começando a vender online.,sim
+FB-042,U-039,marca,Ticket de suporte,2026-09-12,Defini a comissão errada e não sei se isso afeta quem já se inscreveu.,sim
+FB-043,U-001,creator,Ticket de suporte,2026-09-14,Não sei se as pessoas estão clicando no meu link.,sim
+FB-044,U-073,creator,Reunião com usuário,2026-09-14,O app fecha sozinho no meu Android antigo.,sim
+FB-045,U-024,creator,Reunião com usuário,2026-09-16,Eu dependo desse dinheiro para pagar edição de vídeo. Atrasou duas vezes e eu fiquei no prejuízo.,sim
+FB-046,U-050,marca,Ticket de suporte,2026-09-18,Preciso de relatório por creator para decidir a quem dar bônus.,sim
+FB-047,U-061,marca,Ticket de suporte,2026-09-21,Não tenho critério claro para aprovar ou recusar creators.,sim
+FB-048,U-002,creator,Reunião com usuário,2026-09-22,"Eu divulgo todo dia nos stories, mas no painel eu não consigo entender se está dando resultado ou não.",sim
+FB-049,U-037,produtor,Reunião com usuário,2026-09-25,"O suporte demora, e quando responde parece que não leu o que escrevi.",sim
+FB-050,U-033,creator,Ticket de suporte,2026-09-28,Como sei se a comissão de 10% é boa ou se existem produtos com melhor retorno?,sim
+FB-051,U-067,creator,Ticket de suporte,2026-09-29,"Quero agradecer ao time de suporte, resolveram meu problema rápido.",sim
+FB-052,U-045,produtor,Reunião com usuário,2026-09-30,Falta um passo a passo do cadastro. Tive que perguntar a um conhecido.,sim
+FB-053,U-019,creator,Ticket de suporte,2026-10-01,Mesma dúvida de antes: qual o prazo exato entre a venda e o pagamento?,sim
+FB-054,U-052,creator,Ticket de suporte,2026-10-02,Minha comissão sumiu do saldo. Disseram que foi cancelamento do pedido mas ninguém me avisou.,sim
+FB-055,U-003,creator,Avaliação na loja de apps,2026-10-03,"Não sei se meu link está funcionando. Postei ontem e não aparece nada, nem sei se é normal.",sim
+FB-056,U-004,creator,Rede social,2026-10-05,alguém mais acha confuso o painel de cliques da plataforma? já postei 3x e não sei dizer qual post trouxe gente,sim
+FB-057,U-074,produtor,Ticket de suporte,2026-10-06,"Preciso emitir nota fiscal pelo sistema, não sei se existe essa função.",sim
+FB-058,U-005,creator,Ticket de suporte,2026-10-08,"Não entendo os resultados da minha divulgação. Aparece um número de cliques e outro de vendas, mas não sei como se relacionam.",sim
+FB-059,U-047,marca,Reunião com usuário,2026-10-09,Não tenho visão do perfil do público dos creators antes de aprová-los.,sim
+FB-060,U-015,creator,Reunião com usuário,2026-10-10,"Pra mim o painel de cliques é bem claro, uso toda semana e consigo ver o que rende mais.",sim
+FB-061,U-053,creator,Avaliação na loja de apps,2026-10-10,Venda estornada e a comissão foi descontada sem explicação. Perdi dinheiro de uma divulgação que fiz de verdade.,sim
+FB-062,U-006,creator,Reunião com usuário,2026-10-11,Quando eu mando o link no grupo do WhatsApp eu fico no escuro. Não tem como saber se alguém abriu.,sim
+FB-063,U-028,creator,Rede social,2026-10-12,"catálogo de produtos precisa de filtros decentes, perco horas procurando",sim
+FB-064,U-025,creator,Avaliação na loja de apps,2026-10-13,Saque demorado e sem previsão. Já cogitei sair da plataforma.,sim
+FB-065,U-007,creator,Avaliação na loja de apps,2026-10-14,"App bom, mas faltam dados de acompanhamento dos meus links. Fico sem saber o que funcionou.",sim
+FB-066,U-062,produtor,Reunião com usuário,2026-10-14,Perdi creators bons porque demorei a ver a inscrição deles.,sim
+FB-067,U-054,creator,Ticket de suporte,2026-10-15,Não entendo por que a comissão que estava 'aprovada' voltou para 'pendente'.,sim
+FB-068,U-042,produtor,Avaliação na loja de apps,2026-10-16,Ainda tenho dúvida se o cadastro do produto foi concluído; não recebi confirmação.,sim
+FB-069,U-008,creator,Ticket de suporte,2026-10-17,"Minha dúvida é se o link que gerei está ativo. Cliquei nele e abriu, mas no painel continua zerado.",sim
+FB-070,U-001,creator,Ticket de suporte,2026-10-19,Voltei a perguntar: como eu sei de qual rede veio o clique? Tenho link no Instagram e no TikTok e vejo tudo junto.,sim
+FB-071,U-034,creator,Ticket de suporte,2026-10-20,Segue sem resposta o chamado que abri há 9 dias.,sim
+FB-072,U-009,creator,Rede social,2026-10-21,Postei o link do produto faz 5 dias e o painel mostra 0. Será que ninguém clicou ou eu fiz algo errado?,sim
+FB-073,U-068,marca,Reunião com usuário,2026-10-22,A possibilidade de definir comissão por produto é um diferencial.,sim
+FB-074,U-055,creator,Rede social,2026-10-23,"comissão descontada por devolução e a gente nem é avisado, muito injusto",sim
+FB-075,U-010,creator,Reunião com usuário,2026-10-24,"Eu queria um relatório simples: quantas pessoas viram, quantas clicaram, quantas compraram. Hoje eu junto tudo de cabeça.",sim
+FB-076,U-051,marca,Avaliação na loja de apps,2026-10-26,Falta comparar o desempenho entre creators lado a lado.,sim
+FB-077,U-016,creator,Avaliação na loja de apps,2026-10-27,"Acompanho meus links sem dificuldade, o painel mostra tudo que eu preciso.",sim
+FB-078,U-011,creator,Ticket de suporte,2026-10-28,Os números do painel atualizam quando? Às vezes olho de manhã e à noite e parece parado.,sim
+FB-079,U-052,creator,Reunião com usuário,2026-10-29,Preciso saber quando uma venda pode ser cancelada e quanto tempo isso afeta minha comissão.,sim
+FB-080,U-026,creator,Rede social,2026-10-30,"comissão chegando em dia diferente do combinado, alguém sabe se mudou a regra?",sim
+FB-081,U-075,creator,Avaliação na loja de apps,2026-10-31,Poderiam ter versão em inglês.,sim
+FB-082,U-059,marca,Ticket de suporte,2026-11-01,Preciso de alerta quando chega nova inscrição.,sim
+FB-083,U-012,creator,Avaliação na loja de apps,2026-11-02,Não consigo comparar o desempenho de um produto com outro que eu divulgo. Tudo fica misturado.,sim
+FB-084,U-040,marca,Ticket de suporte,2026-11-03,Os termos de comissão estão em linguagem jurídica que ninguém entende.,sim
+FB-085,U-017,creator,Rede social,2026-11-04,"Achei fácil ver minhas vendas por link. Só queria mais gráficos bonitos, mas entendo tudo.",sim
+FB-086,U-056,marca,Ticket de suporte,2026-11-05,"Meus creators reclamam de comissão revertida após devolução, e eu não consigo explicar o que ocorreu.",sim
+FB-087,U-003,creator,Ticket de suporte,2026-11-06,Ainda não sei dizer se meu público está interessado. O painel me mostra poucas informações.,sim
+FB-088,U-038,creator,Avaliação na loja de apps,2026-11-07,Atendimento fraco. Precisei repetir minha dúvida três vezes.,sim
+FB-089,U-063,creator,Rede social,2026-11-08,recomendo a YouShop pra quem quer monetizar a audiência,sim
+FB-090,U-005,creator,Rede social,2026-11-09,difícil saber se a divulgação valeu a pena sem sair planilhando por fora,sim
+FB-091,U-020,creator,Ticket de suporte,2026-11-10,"Não tenho como conferir como a comissão foi calculada, só vejo o valor final.",sim
+FB-092,U-048,produtor,Ticket de suporte,2026-11-11,"Quero saber se um creator trouxe venda mesmo ou foi coincidência, não dá pra ver.",sim
+FB-093,U-002,creator,Ticket de suporte,2026-11-12,"Preciso de ajuda para interpretar o painel de desempenho, os termos não são claros pra mim (o que é 'clique único'?).",sim
+FB-094,U-057,creator,Avaliação na loja de apps,2026-11-13,Status da venda muda sozinho e não aparece o motivo.,sim
+FB-095,U-069,creator,Avaliação na loja de apps,2026-11-14,"Interface limpa e rápida, nota 5.",sim
+FB-096,U-004,creator,Reunião com usuário,2026-11-15,Eu faço vários vídeos por semana e não consigo ligar cada vídeo ao resultado. Fico adivinhando o que repetir.,sim
+FB-097,U-076,marca,Rede social,2026-11-16,"sinceramente nem sei se vou continuar usando, ainda avaliando",sim
+FB-098,U-023,creator,Reunião com usuário,2026-11-18,Gostaria de um extrato que mostrasse venda por venda com o valor da comissão.,sim
+FB-099,U-053,creator,Ticket de suporte,2026-11-19,Segue sem resposta: por que descontaram a comissão da venda de outubro?,sim
+FB-100,U-021,creator,Rede social,2026-11-20,dá pra mostrar na tela quando a comissão vai cair? seria o mínimo,sim
