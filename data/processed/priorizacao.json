@@ -1,0 +1,1328 @@
+{
+  "data_referencia": "2026-11-20",
+  "dados_ficticios": true,
+  "pesos": {
+    "alcance": 0.3,
+    "severidade": 0.25,
+    "tendencia": 0.2,
+    "etapa": 0.15,
+    "confianca": 0.1
+  },
+  "total_feedbacks": 100,
+  "total_usuarios": 76,
+  "padroes": [
+    {
+      "padrao_id": "P-01.1",
+      "nome": "Descontos, estornos e alteração de status de vendas sem aviso ou explicação",
+      "descricao": "Subtema do padrão P-01: Dúvidas e falta de clareza sobre prazos, regras e cálculo de comissões",
+      "coerente": true,
+      "feedback_ids": [
+        "FB-022",
+        "FB-030",
+        "FB-054",
+        "FB-061",
+        "FB-067",
+        "FB-074",
+        "FB-079",
+        "FB-091",
+        "FB-094",
+        "FB-099"
+      ],
+      "observacao": "Dividido do padrão P-01, apontado como misto pela IA.",
+      "padrao_pai": "P-01",
+      "origem": "dividido",
+      "estatisticas": {
+        "total_feedbacks": 10,
+        "usuarios_distintos": 8,
+        "personas": {
+          "creator": 10
+        },
+        "canais": {
+          "Reunião com usuário": 2,
+          "Ticket de suporte": 5,
+          "Avaliação na loja de apps": 2,
+          "Rede social": 1
+        },
+        "feedbacks_por_mes": {
+          "2026-07": 1,
+          "2026-08": 1,
+          "2026-10": 5,
+          "2026-11": 3
+        },
+        "data_inicio": "2026-07-30",
+        "data_fim": "2026-11-19",
+        "datas": [
+          "2026-07-30",
+          "2026-08-18",
+          "2026-10-02",
+          "2026-10-10",
+          "2026-10-15",
+          "2026-10-23",
+          "2026-10-29",
+          "2026-11-10",
+          "2026-11-13",
+          "2026-11-19"
+        ],
+        "tipo_relato": {
+          "problema": 8,
+          "duvida": 2
+        },
+        "severidade": {
+          "media": 7,
+          "baixa": 2,
+          "alta": 1
+        },
+        "etapa_jornada": {
+          "comissao_e_pagamento": 9,
+          "venda_e_atribuicao": 1
+        },
+        "com_extracao": 10
+      },
+      "elegivel": true,
+      "motivo_exclusao": null,
+      "pontuacao": {
+        "total": 78.8,
+        "criterios": {
+          "alcance": {
+            "valor": 0.8,
+            "peso": 0.3,
+            "contribuicao": 24.0,
+            "explicacao": "8 usuários distintos; o maior padrão elegível tem 10."
+          },
+          "severidade": {
+            "valor": 0.56,
+            "peso": 0.25,
+            "contribuicao": 14.0,
+            "explicacao": "Severidade relatada: 1 alta, 7 média, 2 baixa (média ponderada 0.56); 1 relatos de gravidade alta."
+          },
+          "tendencia": {
+            "valor": 0.8,
+            "peso": 0.2,
+            "contribuicao": 16.0,
+            "explicacao": "7 relatos nos últimos 45 dias contra 1 nos 45 anteriores (0.5 = estável)."
+          },
+          "etapa": {
+            "valor": 0.99,
+            "peso": 0.15,
+            "contribuicao": 14.8,
+            "explicacao": "Etapa predominante: comissao_e_pagamento (importância média 0.99, ilustrativa)."
+          },
+          "confianca": {
+            "valor": 1.0,
+            "peso": 0.1,
+            "contribuicao": 10.0,
+            "explicacao": "8 usuários, 4 canais, padrão coerente, 10/10 relatos com extração."
+          }
+        }
+      },
+      "nivel_confianca": "alta"
+    },
+    {
+      "padrao_id": "P-03",
+      "nome": "Dificuldade em visualizar cliques e métricas de desempenho dos links",
+      "descricao": "Os usuários relatam falta de clareza, ausência de dados ou dificuldade em entender os cliques, a origem e o desempenho de seus links de divulgação no painel.",
+      "coerente": true,
+      "feedback_ids": [
+        "FB-017",
+        "FB-043",
+        "FB-055",
+        "FB-056",
+        "FB-058",
+        "FB-062",
+        "FB-065",
+        "FB-069",
+        "FB-070",
+        "FB-072",
+        "FB-075",
+        "FB-090"
+      ],
+      "observacao": null,
+      "padrao_pai": null,
+      "origem": "original",
+      "estatisticas": {
+        "total_feedbacks": 12,
+        "usuarios_distintos": 10,
+        "personas": {
+          "creator": 12
+        },
+        "canais": {
+          "Ticket de suporte": 5,
+          "Avaliação na loja de apps": 2,
+          "Rede social": 3,
+          "Reunião com usuário": 2
+        },
+        "feedbacks_por_mes": {
+          "2026-07": 1,
+          "2026-09": 1,
+          "2026-10": 9,
+          "2026-11": 1
+        },
+        "data_inicio": "2026-07-20",
+        "data_fim": "2026-11-09",
+        "datas": [
+          "2026-07-20",
+          "2026-09-14",
+          "2026-10-03",
+          "2026-10-05",
+          "2026-10-08",
+          "2026-10-11",
+          "2026-10-14",
+          "2026-10-17",
+          "2026-10-19",
+          "2026-10-21",
+          "2026-10-24",
+          "2026-11-09"
+        ],
+        "tipo_relato": {
+          "duvida": 6,
+          "problema": 4,
+          "sugestao": 2
+        },
+        "severidade": {
+          "baixa": 6,
+          "media": 4,
+          "nao_aplicavel": 2
+        },
+        "etapa_jornada": {
+          "acompanhamento_de_desempenho": 11,
+          "geracao_e_divulgacao_do_link": 1
+        },
+        "com_extracao": 12
+      },
+      "elegivel": true,
+      "motivo_exclusao": null,
+      "pontuacao": {
+        "total": 74.8,
+        "criterios": {
+          "alcance": {
+            "valor": 1.0,
+            "peso": 0.3,
+            "contribuicao": 30.0,
+            "explicacao": "10 usuários distintos; o maior padrão elegível tem 10."
+          },
+          "severidade": {
+            "valor": 0.36,
+            "peso": 0.25,
+            "contribuicao": 9.0,
+            "explicacao": "Severidade relatada: 0 alta, 4 média, 6 baixa (média ponderada 0.36); 0 relatos de gravidade alta."
+          },
+          "tendencia": {
+            "valor": 0.692,
+            "peso": 0.2,
+            "contribuicao": 13.8,
+            "explicacao": "8 relatos nos últimos 45 dias contra 3 nos 45 anteriores (0.5 = estável)."
+          },
+          "etapa": {
+            "valor": 0.8,
+            "peso": 0.15,
+            "contribuicao": 12.0,
+            "explicacao": "Etapa predominante: acompanhamento_de_desempenho (importância média 0.80, ilustrativa)."
+          },
+          "confianca": {
+            "valor": 1.0,
+            "peso": 0.1,
+            "contribuicao": 10.0,
+            "explicacao": "10 usuários, 4 canais, padrão coerente, 12/12 relatos com extração."
+          }
+        }
+      },
+      "nivel_confianca": "alta"
+    },
+    {
+      "padrao_id": "P-01.2",
+      "nome": "Dúvidas sobre prazos de liberação e datas de repasse da comissão",
+      "descricao": "Subtema do padrão P-01: Dúvidas e falta de clareza sobre prazos, regras e cálculo de comissões",
+      "coerente": true,
+      "feedback_ids": [
+        "FB-003",
+        "FB-008",
+        "FB-025",
+        "FB-045",
+        "FB-080",
+        "FB-100"
+      ],
+      "observacao": "Dividido do padrão P-01, apontado como misto pela IA.",
+      "padrao_pai": "P-01",
+      "origem": "dividido",
+      "estatisticas": {
+        "total_feedbacks": 6,
+        "usuarios_distintos": 5,
+        "personas": {
+          "creator": 6
+        },
+        "canais": {
+          "Ticket de suporte": 2,
+          "Rede social": 3,
+          "Reunião com usuário": 1
+        },
+        "feedbacks_por_mes": {
+          "2026-06": 2,
+          "2026-08": 1,
+          "2026-09": 1,
+          "2026-10": 1,
+          "2026-11": 1
+        },
+        "data_inicio": "2026-06-10",
+        "data_fim": "2026-11-20",
+        "datas": [
+          "2026-06-10",
+          "2026-06-25",
+          "2026-08-05",
+          "2026-09-16",
+          "2026-10-30",
+          "2026-11-20"
+        ],
+        "tipo_relato": {
+          "duvida": 2,
+          "problema": 3,
+          "sugestao": 1
+        },
+        "severidade": {
+          "media": 3,
+          "baixa": 1,
+          "alta": 1,
+          "nao_aplicavel": 1
+        },
+        "etapa_jornada": {
+          "comissao_e_pagamento": 6
+        },
+        "com_extracao": 6
+      },
+      "elegivel": true,
+      "motivo_exclusao": null,
+      "pontuacao": {
+        "total": 67.0,
+        "criterios": {
+          "alcance": {
+            "valor": 0.5,
+            "peso": 0.3,
+            "contribuicao": 15.0,
+            "explicacao": "5 usuários distintos; o maior padrão elegível tem 10."
+          },
+          "severidade": {
+            "valor": 0.6,
+            "peso": 0.25,
+            "contribuicao": 15.0,
+            "explicacao": "Severidade relatada: 1 alta, 3 média, 1 baixa (média ponderada 0.60); 1 relatos de gravidade alta."
+          },
+          "tendencia": {
+            "valor": 0.6,
+            "peso": 0.2,
+            "contribuicao": 12.0,
+            "explicacao": "2 relatos nos últimos 45 dias contra 1 nos 45 anteriores (0.5 = estável)."
+          },
+          "etapa": {
+            "valor": 1.0,
+            "peso": 0.15,
+            "contribuicao": 15.0,
+            "explicacao": "Etapa predominante: comissao_e_pagamento (importância média 1.00, ilustrativa)."
+          },
+          "confianca": {
+            "valor": 1.0,
+            "peso": 0.1,
+            "contribuicao": 10.0,
+            "explicacao": "5 usuários, 3 canais, padrão coerente, 6/6 relatos com extração."
+          }
+        }
+      },
+      "nivel_confianca": "alta"
+    },
+    {
+      "padrao_id": "P-06",
+      "nome": "Demora e respostas insatisfatórias no atendimento de suporte",
+      "descricao": "Os usuários relatam demora excessiva na resposta aos chamados, ausência de retorno e respostas padronizadas que demonstram falta de atenção ao problema relatado.",
+      "coerente": false,
+      "feedback_ids": [
+        "FB-015",
+        "FB-033",
+        "FB-040",
+        "FB-049",
+        "FB-071",
+        "FB-088",
+        "FB-097"
+      ],
+      "observacao": "O relato FB-097 trata de dúvida geral sobre a continuidade de uso da plataforma e não aborda diretamente o atendimento de suporte.",
+      "padrao_pai": null,
+      "origem": "original",
+      "estatisticas": {
+        "total_feedbacks": 7,
+        "usuarios_distintos": 6,
+        "personas": {
+          "creator": 4,
+          "marca": 2,
+          "produtor": 1
+        },
+        "canais": {
+          "Avaliação na loja de apps": 2,
+          "Rede social": 2,
+          "Ticket de suporte": 2,
+          "Reunião com usuário": 1
+        },
+        "feedbacks_por_mes": {
+          "2026-07": 1,
+          "2026-08": 1,
+          "2026-09": 2,
+          "2026-10": 1,
+          "2026-11": 2
+        },
+        "data_inicio": "2026-07-12",
+        "data_fim": "2026-11-16",
+        "datas": [
+          "2026-07-12",
+          "2026-08-22",
+          "2026-09-09",
+          "2026-09-25",
+          "2026-10-20",
+          "2026-11-07",
+          "2026-11-16"
+        ],
+        "tipo_relato": {
+          "problema": 6,
+          "outro": 1
+        },
+        "severidade": {
+          "alta": 3,
+          "media": 3,
+          "baixa": 1
+        },
+        "etapa_jornada": {
+          "suporte_e_atendimento": 6,
+          "outra_ou_indefinida": 1
+        },
+        "com_extracao": 7
+      },
+      "elegivel": true,
+      "motivo_exclusao": null,
+      "pontuacao": {
+        "total": 62.9,
+        "criterios": {
+          "alcance": {
+            "valor": 0.6,
+            "peso": 0.3,
+            "contribuicao": 18.0,
+            "explicacao": "6 usuários distintos; o maior padrão elegível tem 10."
+          },
+          "severidade": {
+            "valor": 0.714,
+            "peso": 0.25,
+            "contribuicao": 17.9,
+            "explicacao": "Severidade relatada: 3 alta, 3 média, 1 baixa (média ponderada 0.71); 3 relatos de gravidade alta."
+          },
+          "tendencia": {
+            "valor": 0.571,
+            "peso": 0.2,
+            "contribuicao": 11.4,
+            "explicacao": "3 relatos nos últimos 45 dias contra 2 nos 45 anteriores (0.5 = estável)."
+          },
+          "etapa": {
+            "valor": 0.471,
+            "peso": 0.15,
+            "contribuicao": 7.1,
+            "explicacao": "Etapa predominante: suporte_e_atendimento (importância média 0.47, ilustrativa)."
+          },
+          "confianca": {
+            "valor": 0.85,
+            "peso": 0.1,
+            "contribuicao": 8.5,
+            "explicacao": "6 usuários, 4 canais, padrão misto, 7/7 relatos com extração."
+          }
+        }
+      },
+      "nivel_confianca": "média"
+    },
+    {
+      "padrao_id": "P-02.1",
+      "nome": "Dificuldades e demora no fluxo de aprovação de inscrições de creators",
+      "descricao": "Subtema do padrão P-02: Dificuldades de gestão e falta de visibilidade sobre creators",
+      "coerente": true,
+      "feedback_ids": [
+        "FB-009",
+        "FB-018",
+        "FB-026",
+        "FB-039",
+        "FB-047",
+        "FB-059",
+        "FB-066"
+      ],
+      "observacao": "Dividido do padrão P-02, apontado como misto pela IA.",
+      "padrao_pai": "P-02",
+      "origem": "dividido",
+      "estatisticas": {
+        "total_feedbacks": 7,
+        "usuarios_distintos": 6,
+        "personas": {
+          "produtor": 4,
+          "marca": 3
+        },
+        "canais": {
+          "Ticket de suporte": 2,
+          "Reunião com usuário": 3,
+          "Avaliação na loja de apps": 1,
+          "Rede social": 1
+        },
+        "feedbacks_por_mes": {
+          "2026-07": 2,
+          "2026-08": 1,
+          "2026-09": 2,
+          "2026-10": 2
+        },
+        "data_inicio": "2026-07-02",
+        "data_fim": "2026-10-14",
+        "datas": [
+          "2026-07-02",
+          "2026-07-22",
+          "2026-08-08",
+          "2026-09-07",
+          "2026-09-21",
+          "2026-10-09",
+          "2026-10-14"
+        ],
+        "tipo_relato": {
+          "problema": 7
+        },
+        "severidade": {
+          "media": 5,
+          "baixa": 1,
+          "alta": 1
+        },
+        "etapa_jornada": {
+          "descoberta_e_inscricao_de_creators": 7
+        },
+        "com_extracao": 7
+      },
+      "elegivel": true,
+      "motivo_exclusao": null,
+      "pontuacao": {
+        "total": 62.0,
+        "criterios": {
+          "alcance": {
+            "valor": 0.6,
+            "peso": 0.3,
+            "contribuicao": 18.0,
+            "explicacao": "6 usuários distintos; o maior padrão elegível tem 10."
+          },
+          "severidade": {
+            "valor": 0.6,
+            "peso": 0.25,
+            "contribuicao": 15.0,
+            "explicacao": "Severidade relatada: 1 alta, 5 média, 1 baixa (média ponderada 0.60); 1 relatos de gravidade alta."
+          },
+          "tendencia": {
+            "valor": 0.5,
+            "peso": 0.2,
+            "contribuicao": 10.0,
+            "explicacao": "2 relatos nos últimos 45 dias contra 2 nos 45 anteriores (0.5 = estável)."
+          },
+          "etapa": {
+            "valor": 0.6,
+            "peso": 0.15,
+            "contribuicao": 9.0,
+            "explicacao": "Etapa predominante: descoberta_e_inscricao_de_creators (importância média 0.60, ilustrativa)."
+          },
+          "confianca": {
+            "valor": 1.0,
+            "peso": 0.1,
+            "contribuicao": 10.0,
+            "explicacao": "6 usuários, 4 canais, padrão coerente, 7/7 relatos com extração."
+          }
+        }
+      },
+      "nivel_confianca": "alta"
+    },
+    {
+      "padrao_id": "P-02.2",
+      "nome": "Falta de visibilidade sobre vendas, desempenho e perfil dos creators",
+      "descricao": "Subtema do padrão P-02: Dificuldades de gestão e falta de visibilidade sobre creators",
+      "coerente": true,
+      "feedback_ids": [
+        "FB-004",
+        "FB-012",
+        "FB-027",
+        "FB-035",
+        "FB-076",
+        "FB-092"
+      ],
+      "observacao": "Dividido do padrão P-02, apontado como misto pela IA.",
+      "padrao_pai": "P-02",
+      "origem": "dividido",
+      "estatisticas": {
+        "total_feedbacks": 6,
+        "usuarios_distintos": 5,
+        "personas": {
+          "marca": 5,
+          "produtor": 1
+        },
+        "canais": {
+          "Reunião com usuário": 2,
+          "Ticket de suporte": 2,
+          "Rede social": 1,
+          "Avaliação na loja de apps": 1
+        },
+        "feedbacks_por_mes": {
+          "2026-06": 1,
+          "2026-07": 1,
+          "2026-08": 2,
+          "2026-10": 1,
+          "2026-11": 1
+        },
+        "data_inicio": "2026-06-15",
+        "data_fim": "2026-11-11",
+        "datas": [
+          "2026-06-15",
+          "2026-07-06",
+          "2026-08-10",
+          "2026-08-27",
+          "2026-10-26",
+          "2026-11-11"
+        ],
+        "tipo_relato": {
+          "problema": 3,
+          "sugestao": 2,
+          "duvida": 1
+        },
+        "severidade": {
+          "media": 3,
+          "nao_aplicavel": 2,
+          "baixa": 1
+        },
+        "etapa_jornada": {
+          "acompanhamento_de_desempenho": 4,
+          "descoberta_e_inscricao_de_creators": 2
+        },
+        "com_extracao": 6
+      },
+      "elegivel": true,
+      "motivo_exclusao": null,
+      "pontuacao": {
+        "total": 60.5,
+        "criterios": {
+          "alcance": {
+            "valor": 0.5,
+            "peso": 0.3,
+            "contribuicao": 15.0,
+            "explicacao": "5 usuários distintos; o maior padrão elegível tem 10."
+          },
+          "severidade": {
+            "valor": 0.5,
+            "peso": 0.25,
+            "contribuicao": 12.5,
+            "explicacao": "Severidade relatada: 0 alta, 3 média, 1 baixa (média ponderada 0.50); 0 relatos de gravidade alta."
+          },
+          "tendencia": {
+            "valor": 0.6,
+            "peso": 0.2,
+            "contribuicao": 12.0,
+            "explicacao": "2 relatos nos últimos 45 dias contra 1 nos 45 anteriores (0.5 = estável)."
+          },
+          "etapa": {
+            "valor": 0.733,
+            "peso": 0.15,
+            "contribuicao": 11.0,
+            "explicacao": "Etapa predominante: acompanhamento_de_desempenho (importância média 0.73, ilustrativa)."
+          },
+          "confianca": {
+            "valor": 1.0,
+            "peso": 0.1,
+            "contribuicao": 10.0,
+            "explicacao": "5 usuários, 4 canais, padrão coerente, 6/6 relatos com extração."
+          }
+        }
+      },
+      "nivel_confianca": "alta"
+    },
+    {
+      "padrao_id": "P-05",
+      "nome": "Dificuldade na busca, filtragem e avaliação de produtos no catálogo",
+      "descricao": "Os creators relatam dificuldade para encontrar itens adequados ao seu nicho, falta de filtros, excesso de opções e ausência de dados de conversão e desempenho na listagem.",
+      "coerente": true,
+      "feedback_ids": [
+        "FB-001",
+        "FB-006",
+        "FB-010",
+        "FB-032",
+        "FB-038",
+        "FB-063",
+        "FB-083"
+      ],
+      "observacao": null,
+      "padrao_pai": null,
+      "origem": "original",
+      "estatisticas": {
+        "total_feedbacks": 7,
+        "usuarios_distintos": 6,
+        "personas": {
+          "creator": 7
+        },
+        "canais": {
+          "Reunião com usuário": 2,
+          "Avaliação na loja de apps": 3,
+          "Ticket de suporte": 1,
+          "Rede social": 1
+        },
+        "feedbacks_por_mes": {
+          "2026-06": 2,
+          "2026-07": 1,
+          "2026-08": 1,
+          "2026-09": 1,
+          "2026-10": 1,
+          "2026-11": 1
+        },
+        "data_inicio": "2026-06-05",
+        "data_fim": "2026-11-02",
+        "datas": [
+          "2026-06-05",
+          "2026-06-20",
+          "2026-07-03",
+          "2026-08-20",
+          "2026-09-05",
+          "2026-10-12",
+          "2026-11-02"
+        ],
+        "tipo_relato": {
+          "problema": 4,
+          "duvida": 1,
+          "sugestao": 2
+        },
+        "severidade": {
+          "media": 3,
+          "baixa": 2,
+          "nao_aplicavel": 2
+        },
+        "etapa_jornada": {
+          "descoberta_e_inscricao_de_creators": 6,
+          "acompanhamento_de_desempenho": 1
+        },
+        "com_extracao": 7
+      },
+      "elegivel": true,
+      "motivo_exclusao": null,
+      "pontuacao": {
+        "total": 60.4,
+        "criterios": {
+          "alcance": {
+            "valor": 0.6,
+            "peso": 0.3,
+            "contribuicao": 18.0,
+            "explicacao": "6 usuários distintos; o maior padrão elegível tem 10."
+          },
+          "severidade": {
+            "valor": 0.44,
+            "peso": 0.25,
+            "contribuicao": 11.0,
+            "explicacao": "Severidade relatada: 0 alta, 3 média, 2 baixa (média ponderada 0.44); 0 relatos de gravidade alta."
+          },
+          "tendencia": {
+            "valor": 0.6,
+            "peso": 0.2,
+            "contribuicao": 12.0,
+            "explicacao": "2 relatos nos últimos 45 dias contra 1 nos 45 anteriores (0.5 = estável)."
+          },
+          "etapa": {
+            "valor": 0.629,
+            "peso": 0.15,
+            "contribuicao": 9.4,
+            "explicacao": "Etapa predominante: descoberta_e_inscricao_de_creators (importância média 0.63, ilustrativa)."
+          },
+          "confianca": {
+            "valor": 1.0,
+            "peso": 0.1,
+            "contribuicao": 10.0,
+            "explicacao": "6 usuários, 4 canais, padrão coerente, 7/7 relatos com extração."
+          }
+        }
+      },
+      "nivel_confianca": "alta"
+    },
+    {
+      "padrao_id": "P-09",
+      "nome": "Dificuldades e sugestões sobre definição e acompanhamento de comissões",
+      "descricao": "Os relatos tratam de dúvidas no cadastro da comissão, falta de opção para alteração posterior, elogio à definição por produto e pedido de extrato detalhado.",
+      "coerente": false,
+      "feedback_ids": [
+        "FB-002",
+        "FB-029",
+        "FB-073",
+        "FB-098"
+      ],
+      "observacao": "O grupo mistura um relato positivo com solicitações de melhoria e dificuldades pontuais em fluxos diferentes.",
+      "padrao_pai": null,
+      "origem": "original",
+      "estatisticas": {
+        "total_feedbacks": 4,
+        "usuarios_distintos": 4,
+        "personas": {
+          "marca": 3,
+          "creator": 1
+        },
+        "canais": {
+          "Reunião com usuário": 3,
+          "Ticket de suporte": 1
+        },
+        "feedbacks_por_mes": {
+          "2026-06": 1,
+          "2026-08": 1,
+          "2026-10": 1,
+          "2026-11": 1
+        },
+        "data_inicio": "2026-06-08",
+        "data_fim": "2026-11-18",
+        "datas": [
+          "2026-06-08",
+          "2026-08-14",
+          "2026-10-22",
+          "2026-11-18"
+        ],
+        "tipo_relato": {
+          "problema": 2,
+          "elogio": 1,
+          "sugestao": 1
+        },
+        "severidade": {
+          "media": 2,
+          "nao_aplicavel": 2
+        },
+        "etapa_jornada": {
+          "cadastro_do_produto": 3,
+          "acompanhamento_de_desempenho": 1
+        },
+        "com_extracao": 4
+      },
+      "elegivel": true,
+      "motivo_exclusao": null,
+      "pontuacao": {
+        "total": 59.9,
+        "criterios": {
+          "alcance": {
+            "valor": 0.4,
+            "peso": 0.3,
+            "contribuicao": 12.0,
+            "explicacao": "4 usuários distintos; o maior padrão elegível tem 10."
+          },
+          "severidade": {
+            "valor": 0.6,
+            "peso": 0.25,
+            "contribuicao": 15.0,
+            "explicacao": "Severidade relatada: 0 alta, 2 média, 0 baixa (média ponderada 0.60); 0 relatos de gravidade alta."
+          },
+          "tendencia": {
+            "valor": 0.75,
+            "peso": 0.2,
+            "contribuicao": 15.0,
+            "explicacao": "2 relatos nos últimos 45 dias contra 0 nos 45 anteriores (0.5 = estável)."
+          },
+          "etapa": {
+            "valor": 0.725,
+            "peso": 0.15,
+            "contribuicao": 10.9,
+            "explicacao": "Etapa predominante: cadastro_do_produto (importância média 0.72, ilustrativa)."
+          },
+          "confianca": {
+            "valor": 0.703,
+            "peso": 0.1,
+            "contribuicao": 7.0,
+            "explicacao": "4 usuários, 2 canais, padrão misto, 4/4 relatos com extração."
+          }
+        }
+      },
+      "nivel_confianca": "baixa"
+    },
+    {
+      "padrao_id": "P-10",
+      "nome": "Demora e falta de previsibilidade na liberação e no saque de valores",
+      "descricao": "Os relatos indicam insatisfação com a lentidão na liberação do dinheiro, solicitações de saque retidas em análise e dúvidas sobre os prazos exatos para o pagamento.",
+      "coerente": true,
+      "feedback_ids": [
+        "FB-013",
+        "FB-037",
+        "FB-053",
+        "FB-064"
+      ],
+      "observacao": null,
+      "padrao_pai": null,
+      "origem": "original",
+      "estatisticas": {
+        "total_feedbacks": 4,
+        "usuarios_distintos": 4,
+        "personas": {
+          "creator": 4
+        },
+        "canais": {
+          "Avaliação na loja de apps": 2,
+          "Ticket de suporte": 2
+        },
+        "feedbacks_por_mes": {
+          "2026-07": 1,
+          "2026-09": 1,
+          "2026-10": 2
+        },
+        "data_inicio": "2026-07-08",
+        "data_fim": "2026-10-13",
+        "datas": [
+          "2026-07-08",
+          "2026-09-02",
+          "2026-10-01",
+          "2026-10-13"
+        ],
+        "tipo_relato": {
+          "problema": 3,
+          "duvida": 1
+        },
+        "severidade": {
+          "media": 2,
+          "baixa": 1,
+          "alta": 1
+        },
+        "etapa_jornada": {
+          "comissao_e_pagamento": 4
+        },
+        "com_extracao": 4
+      },
+      "elegivel": true,
+      "motivo_exclusao": null,
+      "pontuacao": {
+        "total": 58.5,
+        "criterios": {
+          "alcance": {
+            "valor": 0.4,
+            "peso": 0.3,
+            "contribuicao": 12.0,
+            "explicacao": "4 usuários distintos; o maior padrão elegível tem 10."
+          },
+          "severidade": {
+            "valor": 0.6,
+            "peso": 0.25,
+            "contribuicao": 15.0,
+            "explicacao": "Severidade relatada: 1 alta, 2 média, 1 baixa (média ponderada 0.60); 1 relatos de gravidade alta."
+          },
+          "tendencia": {
+            "valor": 0.4,
+            "peso": 0.2,
+            "contribuicao": 8.0,
+            "explicacao": "1 relatos nos últimos 45 dias contra 2 nos 45 anteriores (0.5 = estável)."
+          },
+          "etapa": {
+            "valor": 1.0,
+            "peso": 0.15,
+            "contribuicao": 15.0,
+            "explicacao": "Etapa predominante: comissao_e_pagamento (importância média 1.00, ilustrativa)."
+          },
+          "confianca": {
+            "valor": 0.853,
+            "peso": 0.1,
+            "contribuicao": 8.5,
+            "explicacao": "4 usuários, 2 canais, padrão coerente, 4/4 relatos com extração."
+          }
+        }
+      },
+      "nivel_confianca": "média"
+    },
+    {
+      "padrao_id": "P-08",
+      "nome": "Dificuldades de compreensão e visualização de dados no painel de desempenho",
+      "descricao": "Os creators relatam dificuldades para entender as informações, interpretar os termos e verificar os resultados das divulgações no painel.",
+      "coerente": true,
+      "feedback_ids": [
+        "FB-028",
+        "FB-048",
+        "FB-078",
+        "FB-087",
+        "FB-093"
+      ],
+      "observacao": null,
+      "padrao_pai": null,
+      "origem": "original",
+      "estatisticas": {
+        "total_feedbacks": 5,
+        "usuarios_distintos": 4,
+        "personas": {
+          "creator": 5
+        },
+        "canais": {
+          "Reunião com usuário": 2,
+          "Ticket de suporte": 3
+        },
+        "feedbacks_por_mes": {
+          "2026-08": 1,
+          "2026-09": 1,
+          "2026-10": 1,
+          "2026-11": 2
+        },
+        "data_inicio": "2026-08-12",
+        "data_fim": "2026-11-12",
+        "datas": [
+          "2026-08-12",
+          "2026-09-22",
+          "2026-10-28",
+          "2026-11-06",
+          "2026-11-12"
+        ],
+        "tipo_relato": {
+          "problema": 3,
+          "duvida": 2
+        },
+        "severidade": {
+          "baixa": 3,
+          "media": 2
+        },
+        "etapa_jornada": {
+          "acompanhamento_de_desempenho": 5
+        },
+        "com_extracao": 5
+      },
+      "elegivel": true,
+      "motivo_exclusao": null,
+      "pontuacao": {
+        "total": 54.8,
+        "criterios": {
+          "alcance": {
+            "valor": 0.4,
+            "peso": 0.3,
+            "contribuicao": 12.0,
+            "explicacao": "4 usuários distintos; o maior padrão elegível tem 10."
+          },
+          "severidade": {
+            "valor": 0.36,
+            "peso": 0.25,
+            "contribuicao": 9.0,
+            "explicacao": "Severidade relatada: 0 alta, 2 média, 3 baixa (média ponderada 0.36); 0 relatos de gravidade alta."
+          },
+          "tendencia": {
+            "valor": 0.667,
+            "peso": 0.2,
+            "contribuicao": 13.3,
+            "explicacao": "3 relatos nos últimos 45 dias contra 1 nos 45 anteriores (0.5 = estável)."
+          },
+          "etapa": {
+            "valor": 0.8,
+            "peso": 0.15,
+            "contribuicao": 12.0,
+            "explicacao": "Etapa predominante: acompanhamento_de_desempenho (importância média 0.80, ilustrativa)."
+          },
+          "confianca": {
+            "valor": 0.853,
+            "peso": 0.1,
+            "contribuicao": 8.5,
+            "explicacao": "4 usuários, 2 canais, padrão coerente, 5/5 relatos com extração."
+          }
+        }
+      },
+      "nivel_confianca": "média"
+    },
+    {
+      "padrao_id": "P-07",
+      "nome": "Pedidos de novas funcionalidades e dificuldades no cadastro da plataforma",
+      "descricao": "Os relatos cobrem sugestões de recursos visuais e de idioma, além de dificuldades e excesso de etapas no cadastro.",
+      "coerente": false,
+      "feedback_ids": [
+        "FB-005",
+        "FB-014",
+        "FB-020",
+        "FB-036",
+        "FB-052",
+        "FB-081"
+      ],
+      "observacao": "O grupo mistura sugestões gerais de funcionalidades com reclamações específicas sobre o processo de cadastro.",
+      "padrao_pai": null,
+      "origem": "original",
+      "estatisticas": {
+        "total_feedbacks": 6,
+        "usuarios_distintos": 6,
+        "personas": {
+          "creator": 3,
+          "marca": 1,
+          "produtor": 2
+        },
+        "canais": {
+          "Avaliação na loja de apps": 3,
+          "Rede social": 2,
+          "Reunião com usuário": 1
+        },
+        "feedbacks_por_mes": {
+          "2026-06": 1,
+          "2026-07": 2,
+          "2026-08": 1,
+          "2026-09": 1,
+          "2026-10": 1
+        },
+        "data_inicio": "2026-06-18",
+        "data_fim": "2026-10-31",
+        "datas": [
+          "2026-06-18",
+          "2026-07-10",
+          "2026-07-27",
+          "2026-08-29",
+          "2026-09-30",
+          "2026-10-31"
+        ],
+        "tipo_relato": {
+          "sugestao": 4,
+          "problema": 2
+        },
+        "severidade": {
+          "nao_aplicavel": 3,
+          "baixa": 2,
+          "media": 1
+        },
+        "etapa_jornada": {
+          "outra_ou_indefinida": 3,
+          "cadastro_do_produto": 3
+        },
+        "com_extracao": 6
+      },
+      "elegivel": true,
+      "motivo_exclusao": null,
+      "pontuacao": {
+        "total": 50.3,
+        "criterios": {
+          "alcance": {
+            "valor": 0.6,
+            "peso": 0.3,
+            "contribuicao": 18.0,
+            "explicacao": "6 usuários distintos; o maior padrão elegível tem 10."
+          },
+          "severidade": {
+            "valor": 0.333,
+            "peso": 0.25,
+            "contribuicao": 8.3,
+            "explicacao": "Severidade relatada: 0 alta, 1 média, 2 baixa (média ponderada 0.33); 0 relatos de gravidade alta."
+          },
+          "tendencia": {
+            "valor": 0.4,
+            "peso": 0.2,
+            "contribuicao": 8.0,
+            "explicacao": "1 relatos nos últimos 45 dias contra 2 nos 45 anteriores (0.5 = estável)."
+          },
+          "etapa": {
+            "valor": 0.5,
+            "peso": 0.15,
+            "contribuicao": 7.5,
+            "explicacao": "Etapa predominante: outra_ou_indefinida (importância média 0.50, ilustrativa)."
+          },
+          "confianca": {
+            "valor": 0.85,
+            "peso": 0.1,
+            "contribuicao": 8.5,
+            "explicacao": "6 usuários, 3 canais, padrão misto, 6/6 relatos com extração."
+          }
+        }
+      },
+      "nivel_confianca": "média"
+    },
+    {
+      "padrao_id": "P-11",
+      "nome": "Dúvidas e falta de informações em funcionalidades da plataforma",
+      "descricao": "Os relatos mostram dúvidas sobre produtos mais vendidos, emissão de nota fiscal e confirmação de cadastro de produto.",
+      "coerente": false,
+      "feedback_ids": [
+        "FB-016",
+        "FB-057",
+        "FB-068"
+      ],
+      "observacao": "O grupo mistura três temas completamente diferentes de dúvidas dos usuários, sendo mantido como incoerente.",
+      "padrao_pai": null,
+      "origem": "original",
+      "estatisticas": {
+        "total_feedbacks": 3,
+        "usuarios_distintos": 3,
+        "personas": {
+          "creator": 1,
+          "produtor": 2
+        },
+        "canais": {
+          "Rede social": 1,
+          "Ticket de suporte": 1,
+          "Avaliação na loja de apps": 1
+        },
+        "feedbacks_por_mes": {
+          "2026-07": 1,
+          "2026-10": 2
+        },
+        "data_inicio": "2026-07-15",
+        "data_fim": "2026-10-16",
+        "datas": [
+          "2026-07-15",
+          "2026-10-06",
+          "2026-10-16"
+        ],
+        "tipo_relato": {
+          "duvida": 3
+        },
+        "severidade": {
+          "baixa": 3
+        },
+        "etapa_jornada": {
+          "descoberta_e_inscricao_de_creators": 1,
+          "outra_ou_indefinida": 1,
+          "cadastro_do_produto": 1
+        },
+        "com_extracao": 3
+      },
+      "elegivel": true,
+      "motivo_exclusao": null,
+      "pontuacao": {
+        "total": 38.9,
+        "criterios": {
+          "alcance": {
+            "valor": 0.3,
+            "peso": 0.3,
+            "contribuicao": 9.0,
+            "explicacao": "3 usuários distintos; o maior padrão elegível tem 10."
+          },
+          "severidade": {
+            "valor": 0.2,
+            "peso": 0.25,
+            "contribuicao": 5.0,
+            "explicacao": "Severidade relatada: 0 alta, 0 média, 3 baixa (média ponderada 0.20); 0 relatos de gravidade alta."
+          },
+          "tendencia": {
+            "valor": 0.5,
+            "peso": 0.2,
+            "contribuicao": 10.0,
+            "explicacao": "1 relatos nos últimos 45 dias contra 1 nos 45 anteriores (0.5 = estável)."
+          },
+          "etapa": {
+            "valor": 0.533,
+            "peso": 0.15,
+            "contribuicao": 8.0,
+            "explicacao": "Etapa predominante: descoberta_e_inscricao_de_creators (importância média 0.53, ilustrativa)."
+          },
+          "confianca": {
+            "valor": 0.69,
+            "peso": 0.1,
+            "contribuicao": 6.9,
+            "explicacao": "3 usuários, 3 canais, padrão misto, 3/3 relatos com extração."
+          }
+        }
+      },
+      "nivel_confianca": "baixa"
+    },
+    {
+      "padrao_id": "P-04",
+      "nome": "Relatos positivos e sugestões sobre usabilidade e recursos da plataforma",
+      "descricao": "Os usuários relatam experiências positivas com facilidade de uso, painéis, comissões e suporte, além de sugerirem novos recursos.",
+      "coerente": false,
+      "feedback_ids": [
+        "FB-011",
+        "FB-024",
+        "FB-031",
+        "FB-034",
+        "FB-041",
+        "FB-051",
+        "FB-060",
+        "FB-077",
+        "FB-085",
+        "FB-089",
+        "FB-095"
+      ],
+      "observacao": "O grupo mistura elogios gerais, opiniões específicas sobre painéis e uma sugestão de nova integração.",
+      "padrao_pai": null,
+      "origem": "original",
+      "estatisticas": {
+        "total_feedbacks": 11,
+        "usuarios_distintos": 10,
+        "personas": {
+          "creator": 8,
+          "marca": 2,
+          "produtor": 1
+        },
+        "canais": {
+          "Avaliação na loja de apps": 4,
+          "Reunião com usuário": 2,
+          "Rede social": 3,
+          "Ticket de suporte": 2
+        },
+        "feedbacks_por_mes": {
+          "2026-07": 1,
+          "2026-08": 3,
+          "2026-09": 2,
+          "2026-10": 2,
+          "2026-11": 3
+        },
+        "data_inicio": "2026-07-04",
+        "data_fim": "2026-11-14",
+        "datas": [
+          "2026-07-04",
+          "2026-08-03",
+          "2026-08-19",
+          "2026-08-25",
+          "2026-09-11",
+          "2026-09-29",
+          "2026-10-10",
+          "2026-10-27",
+          "2026-11-04",
+          "2026-11-08",
+          "2026-11-14"
+        ],
+        "tipo_relato": {
+          "elogio": 9,
+          "sugestao": 2
+        },
+        "severidade": {
+          "nao_aplicavel": 11
+        },
+        "etapa_jornada": {
+          "outra_ou_indefinida": 5,
+          "venda_e_atribuicao": 1,
+          "comissao_e_pagamento": 1,
+          "suporte_e_atendimento": 1,
+          "acompanhamento_de_desempenho": 3
+        },
+        "com_extracao": 11
+      },
+      "elegivel": false,
+      "motivo_exclusao": "Maioria dos relatos é positiva: não é um problema a priorizar.",
+      "pontuacao": null,
+      "nivel_confianca": null
+    }
+  ],
+  "sem_padrao": [
+    {
+      "feedback_id": "FB-019",
+      "origem": "agrupamento"
+    },
+    {
+      "feedback_id": "FB-044",
+      "origem": "agrupamento"
+    },
+    {
+      "feedback_id": "FB-046",
+      "origem": "agrupamento"
+    },
+    {
+      "feedback_id": "FB-082",
+      "origem": "agrupamento"
+    },
+    {
+      "feedback_id": "FB-084",
+      "origem": "agrupamento"
+    },
+    {
+      "feedback_id": "FB-096",
+      "origem": "agrupamento"
+    },
+    {
+      "feedback_id": "FB-007",
+      "origem": "remanescente de P-01"
+    },
+    {
+      "feedback_id": "FB-050",
+      "origem": "remanescente de P-01"
+    },
+    {
+      "feedback_id": "FB-021",
+      "origem": "remanescente de P-02"
+    },
+    {
+      "feedback_id": "FB-023",
+      "origem": "remanescente de P-02"
+    },
+    {
+      "feedback_id": "FB-042",
+      "origem": "remanescente de P-02"
+    },
+    {
+      "feedback_id": "FB-086",
+      "origem": "remanescente de P-02"
+    }
+  ]
+}

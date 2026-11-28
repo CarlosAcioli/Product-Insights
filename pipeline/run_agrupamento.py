@@ -79,6 +79,9 @@ def main(argv=None) -> int:
     config.AGRUPAMENTO_JSON.write_text(json.dumps(saida, ensure_ascii=False, indent=2),
                                        encoding="utf-8")
     imprimir_relatorio(feedbacks, resultado)
+    print("\nPares de padrões com centros mais parecidos (possíveis padrões redundantes):")
+    for a, b, sim in clustering.pares_mais_proximos(X, rotulos):
+        print(f"   {a} x {b}: {sim:.3f}")
     print(f"\nSalvo em: {config.AGRUPAMENTO_JSON}")
     return 0
 

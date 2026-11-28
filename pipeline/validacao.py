@@ -57,3 +57,33 @@ def validar_nomeacao(ids_do_grupo: set[str], nome: str, ids_por_subtema: list[li
             erros.append(f"Subtema {i} repete IDs já usados em outro subtema: {repetidos}")
         vistos.update(ids)
     return erros
+
+
+GENERICOS = ("melhorar a experiência do usuário", "melhorar a experiência", "melhorar a usabilidade",
+             "aprimorar a experiência")
+CERTEZAS = ("é causado por", "é causada por", "foi causado por", "foi causada por",
+            "comprovadamente", "está comprovado", "fica comprovado")
+
+
+def validar_analise(textos_por_id: dict[str, str], evidencias: list[tuple[str, str]],
+                    textos_acionaveis: list[str], causas: list[str]) -> list[str]:
+    """Garante que a análise cita só relatos do padrão, com trechos literais, sem
+    recomendações genéricas e sem tratar causas como comprovadas."""
+    erros, ids_citados = [], set()
+    for fid, trecho in evidencias:
+        if fid not in textos_por_id:
+            erros.append(f"Evidência cita ID que não pertence ao padrão: {fid}")
+            continue
+        erros += [f"{fid}: {e}" for e in validar_evidencias(textos_por_id[fid], [trecho])]
+        ids_citados.add(fid)
+    if len(ids_citados) < 2:
+        erros.append("Cite evidências de pelo menos 2 relatos diferentes do padrão.")
+    for texto in textos_acionaveis:
+        for g in GENERICOS:
+            if g in texto.lower():
+                erros.append(f"Texto genérico ('{g}'): diga o que muda, onde e para quem.")
+    for c in causas:
+        for k in CERTEZAS:
+            if k in c.lower():
+                erros.append(f"Causa apresentada como certa ('{k}'): escreva como hipótese a investigar.")
+    return erros

@@ -156,5 +156,19 @@ class TestMetricasDoGrupo(unittest.TestCase):
         self.assertNotIn("composicao", res["grupos"][0])
 
 
+
+
+class TestParesProximos(unittest.TestCase):
+    def test_acha_o_par_mais_parecido(self):
+        a = base_vetor(0)
+        b = embeddings.normalizar_linhas((base_vetor(0) + 0.3 * base_vetor(1))[None, :])[0]
+        c = base_vetor(5)
+        X = np.vstack([[a] * 3, [b] * 3, [c] * 3])
+        rot = np.array([0, 0, 0, 1, 1, 1, 2, 2, 2])
+        pares = clustering.pares_mais_proximos(X, rot, k=3)
+        self.assertEqual(pares[0][:2], ("P-01", "P-02"))
+        self.assertGreater(pares[0][2], pares[1][2])
+
+
 if __name__ == "__main__":
     unittest.main()

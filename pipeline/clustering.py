@@ -97,3 +97,15 @@ def resumir_grupos(feedbacks: list[dict], X: np.ndarray, rotulos: np.ndarray,
         grupos.append(grupo)
     sem_padrao = [feedbacks[i]["feedback_id"] for i in np.where(rotulos == -1)[0]]
     return {"grupos": grupos, "sem_padrao": sem_padrao}
+
+
+def pares_mais_proximos(X: np.ndarray, rotulos: np.ndarray, k: int = 5) -> list[tuple[str, str, float]]:
+    """Os k pares de padrões com centros mais parecidos (diagnóstico de padrões redundantes)."""
+    ids = sorted(set(rotulos) - {-1})
+    centros = {}
+    for r in ids:
+        c = X[rotulos == r].mean(axis=0)
+        centros[r] = c / (np.linalg.norm(c) or 1.0)
+    pares = [(f"P-{a + 1:02d}", f"P-{b + 1:02d}", float(centros[a] @ centros[b]))
+             for i, a in enumerate(ids) for b in ids[i + 1:]]
+    return sorted(pares, key=lambda t: -t[2])[:k]

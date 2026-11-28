@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Product Insights · protótipo (dados fictícios)</title>
+<style>
+:root{--az:#17325a;--vd:#a3ef14;--bg:#f4f7ee;--mo:#4d7609;--mu:#5a6b85;--bd:#dfe6d3}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--az)}
+header{background:var(--az);color:#fff;padding:12px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+header h1{font-size:20px;margin:0}.selo{background:var(--vd);color:var(--az);font-weight:700;font-size:12px;padding:4px 10px;border-radius:99px}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}nav button{background:0;border:0;color:#cfd8e8;padding:8px 13px;border-radius:8px;cursor:pointer;font:inherit}
+nav button.on{background:#fff;color:var(--az);font-weight:600}
+.faixa{background:var(--vd);color:var(--az);text-align:center;font-size:13px;font-weight:600;padding:6px 12px}
+main{max-width:1100px;margin:22px auto;padding:0 20px}h2{font-size:19px;margin:26px 0 8px}h3{font-size:15px;margin:18px 0 6px}
+.card{background:#fff;border:1px solid var(--bd);border-radius:12px;padding:14px 18px;margin-bottom:12px}.aviso{border-left:5px solid var(--vd);background:#fbfff0}
+.mu{color:var(--mu);font-size:13px}ul{margin:6px 0;padding-left:20px}a{color:var(--mo)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.kpi b{display:block;font-size:32px}.kpi span{color:var(--mu);font-size:13px}
+.fluxo{display:flex;flex-wrap:wrap;gap:8px}.fluxo div{background:#fff;border:1px solid var(--bd);border-radius:10px;padding:8px 14px;font-weight:600}
+.fluxo i{background:var(--az);color:#fff;font-style:normal;border-radius:99px;padding:1px 8px;margin-right:7px;font-size:12px}
+.btn{background:var(--az);color:#fff;border:0;border-radius:8px;padding:9px 16px;cursor:pointer;font:inherit}.btn:hover{background:var(--mo)}
+.lin{display:grid;grid-template-columns:minmax(150px,2fr) 3fr 52px;gap:12px;align-items:center;padding:6px 0;cursor:pointer}
+.bar{background:#e8eddc;border-radius:99px;height:12px;overflow:hidden;display:flex}.bar i{display:block;height:100%;background:var(--mo)}
+.prob{display:flex;gap:14px;align-items:center;cursor:pointer}.prob:hover{border-color:var(--mo)}.rk{background:var(--az);color:#fff;border-radius:99px;min-width:32px;height:32px;display:grid;place-items:center;font-weight:700}
+.fl{flex:1}.nums{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:13px}
+.cf{border-radius:99px;padding:2px 10px;font-size:12px;font-weight:700}.cf.alta{background:var(--vd)}.cf.média{background:#e6efc9}.cf.baixa{background:#fde9c8}
+.tg{font-size:11px;font-weight:700;border-radius:6px;padding:2px 8px;letter-spacing:.3px}.fato{background:var(--az);color:#fff}.padrao{background:var(--mo);color:#fff}.hip{background:var(--vd);color:var(--az)}.lim{background:#fde9c8}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;background:#fff;font-size:13px}th,td{border-bottom:1px solid var(--bd);padding:7px 9px;text-align:left;vertical-align:top}th{background:#eef3e2}
+select{padding:8px;border-radius:8px;border:1px solid var(--bd);max-width:100%;font:inherit}
+.leg{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;margin-bottom:8px}.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+details{margin-top:6px;font-size:13px}summary{cursor:pointer;color:var(--mo)}label{display:block;margin:6px 0;font-size:13px}input[type=range]{vertical-align:middle;width:220px}
+footer{text-align:center;color:var(--mu);font-size:12px;padding:20px}
+@media(max-width:700px){.lin{grid-template-columns:1fr 52px}.lin .bar{grid-column:1/3}.prob{flex-wrap:wrap}}
+</style></head><body>
+<header><h1>Product Insights</h1><span class="selo">DADOS FICTÍCIOS</span><nav id="nav"></nav></header>
+<div class="faixa">Protótipo demonstrativo com dados fictícios · nada aqui descreve a YouShop real</div>
+<main id="app"></main>
+<footer>Desafio de Inovação · Programa de Estágio YouShop 2027 · A IA sugere, o código conta e valida, Produto decide.</footer>
+<script src="data/dados.js"></script>
+<script>
+if(!window.DADOS){document.getElementById('app').innerHTML='<div class="card">Dados não encontrados. Rode <code>python -m pipeline.exportar_site</code> e recarregue.</div>'}
+else{
+const D=window.DADOS,M=D.meta,P=D.padroes,$=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fd=d=>d.split('-').reverse().join('/'),kv=o=>Object.entries(o||{}).map(([k,v])=>esc(k)+': '+v).join(' · ');
+const CRIT={alcance:'Alcance',severidade:'Severidade relatada',tendencia:'Tendência',etapa:'Etapa da jornada',confianca:'Confiança nas evidências'};
+const COR={alcance:'#17325a',severidade:'#4d7609',tendencia:'#5b7fb5',etapa:'#8fb339',confianca:'#9aa8bd'};
+const AJUSTE_PESOS=true; // ← ponha false para o avaliador NÃO ver o ajuste de pesos (e pode apagar o bloco AJUSTE abaixo)
+const pesos={...M.pesos};let vista='visao',sel=null;
+const total=p=>Object.keys(CRIT).reduce((s,k)=>s+pesos[k]*p.pontuacao.criterios[k].valor,0)*100;
+const ranq=()=>P.filter(p=>p.elegivel).map(p=>({...p,nota:total(p)})).sort((a,b)=>b.nota-a.nota);
+const atual=()=>{const p=P.find(x=>x.padrao_id==sel&&x.elegivel)||ranq()[0];sel=p.padrao_id;return p};
+const conf=p=>`<span class="cf ${p.nivel_confianca}">confiança ${p.nivel_confianca}</span>`;
+const tabela=r=>`<div class="tw"><table><tr><th>ID</th><th>Usuário</th><th>Persona</th><th>Canal</th><th>Data</th><th>Relato original</th></tr>${r.map(x=>`<tr><td>${esc(x.feedback_id)}</td><td>${esc(x.user_id)}</td><td>${esc(x.persona)}</td><td>${esc(x.canal)}</td><td>${fd(x.data)}</td><td>${esc(x.texto)}</td></tr>`).join('')}</table></div>`;
+const lista=a=>`<ul>${a.map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`;
+const seletor=()=>`<select onchange="ir(vista,this.value)">${P.filter(p=>p.elegivel).map(p=>`<option value="${p.padrao_id}"${p.padrao_id==sel?' selected':''}>${p.padrao_id} · ${esc(p.nome)}</option>`).join('')}</select>`;
+function visao(){const r=ranq(),t=r[0];return `<div class="card aviso">⚠ ${esc(M.aviso)}</div><div class="kpis">${[[M.total_feedbacks,'feedbacks analisados'],[M.total_padroes,'padrões identificados'],[M.total_usuarios,'usuários representados'],[M.total_padroes_priorizados,'problemas priorizados']].map(([n,l])=>`<div class="card kpi"><b>${n}</b><span>${l}</span></div>`).join('')}</div>
+<h2>O fluxo da demonstração</h2><div class="fluxo">${['Feedback','Padrão','Evidência','Hipótese','Experimento','Decisão'].map((x,i)=>`<div><i>${i+1}</i>${x}</div>`).join('')}</div>
+<p class="mu">Comece pelo problema de maior prioridade e percorra as abas: Problemas → Investigação → Análise inteligente → Priorização.</p>
+<p><button class="btn" onclick="ir('investigacao','${t.padrao_id}')">Investigar o problema prioritário →</button></p>
+<h2>Principais problemas (nota de prioridade)</h2><div class="card">${r.slice(0,5).map(p=>`<div class="lin" onclick="ir('investigacao','${p.padrao_id}')"><span>${esc(p.nome)}</span><div class="bar"><i style="width:${p.nota}%"></i></div><b>${p.nota.toFixed(1)}</b></div>`).join('')}</div>`}
+function problemas(){const r=ranq(),f=P.filter(p=>!p.elegivel);return `<h2>Problemas identificados pelo sistema</h2><p class="mu">Os relatos foram agrupados por significado (embeddings), sem categorias pré-definidas. Escolha um problema para investigar.</p>${r.map((p,i)=>{const s=p.estatisticas;return `<div class="card prob" onclick="ir('investigacao','${p.padrao_id}')"><div class="rk">${i+1}</div><div class="fl"><b>${esc(p.nome)}</b><div class="mu">${p.padrao_id}${p.coerente?'':' · padrão misto: a IA apontou assuntos diferentes'}</div></div><div class="nums"><span><b>${s.total_feedbacks}</b> relatos</span><span><b>${s.usuarios_distintos}</b> usuários</span><span><b>${p.nota.toFixed(1)}</b> nota</span>${conf(p)}</div></div>`}).join('')}${f.length?`<h3>Fora do ranking</h3>${f.map(p=>`<div class="card mu"><b>${esc(p.nome)}</b> (${p.estatisticas.total_feedbacks} relatos): ${esc(p.motivo_exclusao)}</div>`).join('')}`:''}<p class="mu">${D.sem_padrao.length} relatos não formaram padrão e não entram no ranking.</p>`}
+function investigacao(){const p=atual(),s=p.estatisticas,rel=p.padroes_relacionados;return seletor()+`<h2>${esc(p.nome)}</h2><div class="card"><span class="tg padrao">PADRÃO</span> ${esc(p.descricao)}<div class="mu">Nome e descrição sugeridos por IA; precisam de revisão humana.${p.observacao?' Observação da IA: '+esc(p.observacao):''}</div></div>
+<h3><span class="tg fato">FATOS OBSERVADOS</span></h3><div class="card"><ul><li><b>${s.total_feedbacks}</b> relatos de <b>${s.usuarios_distintos}</b> usuários distintos, de ${fd(s.data_inicio)} a ${fd(s.data_fim)}</li><li>Personas: ${kv(s.personas)}</li><li>Canais: ${kv(s.canais)}</li><li>Severidade relatada: ${kv(s.severidade)}</li><li>Tipos de relato: ${kv(s.tipo_relato)}</li><li>Relatos por mês: ${kv(s.feedbacks_por_mes)}</li></ul></div>
+<h3>Relatos que sustentam o padrão (textos originais)</h3>${tabela(p.relatos)}
+${p.contrapontos.length?`<h3>Possíveis contrapontos</h3><p class="mu">Relatos positivos sobre a mesma etapa, fora do padrão.</p>${tabela(p.contrapontos)}`:''}
+<h3><span class="tg lim">LIMITAÇÕES DAS EVIDÊNCIAS</span></h3><div class="card">${lista(p.limitacoes_automaticas)}</div>
+${rel.length?`<p>Padrões relacionados (mesma etapa): ${rel.map(x=>`<a href="#" onclick="ir('investigacao','${x}');return false">${x}</a>`).join(', ')}</p>`:''}
+<p><button class="btn" onclick="ir('analise','${p.padrao_id}')">Ver a análise inteligente →</button></p>`}
+function analise(){const p=atual(),a=p.analise,h=seletor()+`<h2>${esc(p.nome)}</h2>`;
+if(!a)return h+`<div class="card">Análise não gerada nesta execução (${esc(p.status_analise)}). Os fatos e os relatos continuam disponíveis em Investigação.</div>`;
+const e=a.experimento,m=a.metrica_sucesso;
+return h+`<div class="card aviso">Gerado por IA${p.modelo_analise?' ('+esc(p.modelo_analise)+')':''}. São hipóteses a validar; a decisão final é de quem é de Produto.</div>
+<h3><span class="tg fato">RESUMO E EVIDÊNCIAS</span></h3><div class="card"><p>${esc(a.resumo_problema)}</p><ul>${a.evidencias.map(v=>`<li><b>${esc(v.feedback_id)}</b>: “${esc(v.trecho)}”</li>`).join('')}</ul></div>
+<h3><span class="tg hip">POSSÍVEIS CAUSAS (A INVESTIGAR)</span></h3><div class="card">${lista(a.possiveis_causas)}</div>
+<h3><span class="tg hip">HIPÓTESE DE PRODUTO</span></h3><div class="card">${esc(a.hipotese_produto)}</div>
+<h3>Recomendação</h3><div class="card">${esc(a.recomendacao)}</div>
+<h3>Experimento sugerido</h3><div class="card"><b>${esc(e.tipo)}</b><p>${esc(e.descricao)}</p><ul><li><b>Público:</b> ${esc(e.publico)}</li><li><b>Duração:</b> ${esc(e.duracao_sugerida)}</li><li><b>Critério de decisão:</b> ${esc(e.criterio_de_decisao)}</li></ul></div>
+<h3>Métrica de validação</h3><div class="card"><b>${esc(m.nome)}</b> (${esc(m.direcao)})<p>${esc(m.definicao)}</p><p class="mu">${esc(m.observacao_baseline)}</p></div>
+<h3><span class="tg lim">LIMITAÇÕES DA ANÁLISE</span></h3><div class="card">${lista(a.limitacoes)}</div>`}
+function priorizacao(){const r=ranq(),K=Object.keys(CRIT);return `<h2>Priorização transparente</h2><p class="mu">A nota (0 a 100) é calculada por código, nunca pela IA. Cada barra mostra quanto cada critério contribui para a nota.</p>
+<div class="card"><div class="leg">${K.map(k=>`<span><i style="background:${COR[k]}"></i>${CRIT[k]} (${Math.round(pesos[k]*100)}%)</span>`).join('')}</div>${K.map(k=>`<p><b>${CRIT[k]}:</b> ${esc(M.descricao_criterios[k])}</p>`).join('')}<p class="mu">Os pesos são ilustrativos. Frequência não é gravidade: alcance e severidade são critérios separados.</p></div>
+${AJUSTE_PESOS?ajuste():''}${r.map((p,i)=>`<div class="card"><div class="lin" style="grid-template-columns:minmax(150px,2fr) 3fr 52px"><span><b>${i+1}. ${esc(p.nome)}</b><br><span class="mu">${p.padrao_id} · ${conf(p)}</span></span><div class="bar">${K.map(k=>`<i style="width:${pesos[k]*p.pontuacao.criterios[k].valor*100}%;background:${COR[k]}"></i>`).join('')}</div><b>${p.nota.toFixed(1)}</b></div><details><summary>Por que esta nota?</summary><ul>${K.map(k=>`<li><b>${CRIT[k]}</b> (valor ${p.pontuacao.criterios[k].valor.toFixed(2)}): ${esc(p.pontuacao.criterios[k].explicacao)}</li>`).join('')}</ul></details></div>`).join('')}`}
+/* ===== AJUSTE DE PESOS (opcional). Para remover: AJUSTE_PESOS=false e apague até o fim deste bloco ===== */
+const bruto=Object.fromEntries(Object.entries(M.pesos).map(([k,v])=>[k,Math.round(v*100)]));
+function ajuste(){return `<div class="card"><b>Ajuste os pesos</b> <span class="mu">(opcional; o ranking é recalculado no navegador)</span>${Object.keys(CRIT).map(k=>`<label>${CRIT[k]} <input type="range" min="0" max="100" value="${bruto[k]}" onchange="setPeso('${k}',this.value)"> ${Math.round(pesos[k]*100)}%</label>`).join('')}<button class="btn" onclick="resetPesos()">Restaurar pesos padrão</button></div>`}
+function setPeso(k,v){bruto[k]=+v;const s=Object.values(bruto).reduce((a,b)=>a+b,0);if(!s)return resetPesos();for(const c in bruto)pesos[c]=bruto[c]/s;render()}
+function resetPesos(){for(const c in M.pesos){pesos[c]=M.pesos[c];bruto[c]=Math.round(M.pesos[c]*100)}render()}
+/* ===== fim do bloco de ajuste de pesos ===== */
+const V={visao,problemas,investigacao,analise,priorizacao},N={visao:'Visão geral',problemas:'Problemas',investigacao:'Investigação',analise:'Análise inteligente',priorizacao:'Priorização'};
+function render(){$('#nav').innerHTML=Object.keys(N).map(k=>`<button data-v="${k}" class="${k==vista?'on':''}" onclick="ir('${k}')">${N[k]}</button>`).join('');$('#app').innerHTML=V[vista]()}
+function ir(v,id){vista=v;if(id)sel=id;location.hash=v+(id?':'+id:'');render();scrollTo(0,0)}
+function ler(){const[h,id]=location.hash.slice(1).split(':');if(V[h])vista=h;if(id&&P.some(p=>p.padrao_id==id))sel=id}
+window.ir=ir;window.setPeso=setPeso;window.resetPesos=resetPesos;addEventListener('hashchange',()=>{ler();render()});ler();render();
+}
+</script></body></html>

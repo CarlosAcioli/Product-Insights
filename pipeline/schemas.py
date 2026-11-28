@@ -88,3 +88,37 @@ class NomePadrao(BaseModel):
         description="Preencha quando coerente=false ou houver subproblemas claros.")
     observacao: Optional[str] = Field(
         default=None, description="Limitação ou ponto de atenção sobre o grupo, se houver.")
+
+
+
+class EvidenciaCitada(BaseModel):
+    feedback_id: str = Field(description="ID de um relato DO PADRÃO.")
+    trecho: str = Field(description="Trecho copiado LITERALMENTE desse relato.")
+
+
+class Experimento(BaseModel):
+    tipo: str = Field(description="Ex.: teste A/B, entrevistas, protótipo, análise dos dados de uso.")
+    descricao: str = Field(description="O que será feito, onde no produto e como.")
+    publico: str = Field(description="Quem participa do experimento.")
+    duracao_sugerida: str = Field(description="Duração sugerida.")
+    criterio_de_decisao: str = Field(description="O que precisa acontecer para validar ou descartar.")
+
+
+class MetricaSucesso(BaseModel):
+    nome: str
+    definicao: str = Field(description="Como é medida, de forma verificável.")
+    direcao: Literal["aumentar", "reduzir"]
+    observacao_baseline: str = Field(
+        description="Declare que o valor atual não é conhecido pelos relatos e deve ser medido antes.")
+
+
+class AnaliseProduto(BaseModel):
+    resumo_problema: str
+    evidencias: list[EvidenciaCitada] = Field(min_length=2, max_length=6)
+    possiveis_causas: list[str] = Field(
+        min_length=1, max_length=4, description="Hipóteses a investigar, nunca causas comprovadas.")
+    hipotese_produto: str
+    recomendacao: str
+    experimento: Experimento
+    metrica_sucesso: MetricaSucesso
+    limitacoes: list[str] = Field(min_length=1, max_length=6)

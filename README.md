@@ -56,3 +56,23 @@ python -m pipeline.run_agrupamento --limiar 0.40    # com outro limiar
 ```
 Resultado: `data/processed/agrupamento.json`. Os vetores ficam em cache (`data/cache/embeddings.json`).
 O `--gabarito` só existe para conferir a descoberta; o pipeline normal nunca lê o gabarito.
+
+## Etapas 4 a 6 e o site
+
+```
+python -m pipeline.run_priorizacao     # padrões finais + nota de prioridade + evidências
+python -m pipeline.run_analise         # hipótese, experimento e métrica por padrão (IA)
+python -m pipeline.exportar_site       # gera docs/data/dados.js para o site
+```
+O site é a pasta `docs/` (HTML estático, sem servidor, sem chave de API). Para ver localmente,
+abra `docs/index.html` no navegador. Para remover o ajuste de pesos da interface, mude
+`AJUSTE_PESOS` para `false` no início do script de `docs/index.html`.
+
+## Publicar no GitHub Pages
+
+1. Confira que o `.env` NÃO será enviado: `git check-ignore -v .env` deve mostrar a linha do `.gitignore`.
+2. Na raiz do projeto: `git init`, `git add .`, `git commit -m "Product Insights"`,
+   `git branch -M main`, `git remote add origin https://github.com/CarlosAcioli/Product-Insights.git`,
+   `git push -u origin main`.
+3. No GitHub: Settings → Pages → Source: "Deploy from a branch" → Branch `main`, pasta `/docs` → Save.
+4. Endereço (pode levar alguns minutos): https://carlosacioli.github.io/Product-Insights/

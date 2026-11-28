@@ -54,3 +54,59 @@ MIN_USUARIOS_PADRAO = 3         # abaixo disso o grupo recebe aviso de evidênci
 PADROES_JSON = PROCESSADO_DIR / "padroes.json"
 CACHE_NOMEACAO_DIR = CACHE_DIR / "nomeacao"
 VERSAO_PROMPT_NOMEACAO = "nomeacao-v1"
+
+
+# ---------------- Etapa 4: padrões finais e priorização ----------------
+PRIORIZACAO_JSON = PROCESSADO_DIR / "priorizacao.json"
+
+# Divisão controlada de grupos mistos: só divide se a IA apontou subtemas e pelo menos
+# MIN_SUBTEMAS_PARA_DIVIDIR deles têm MIN_RELATOS_SUBTEMA relatos ou mais.
+MIN_RELATOS_SUBTEMA = 4
+MIN_SUBTEMAS_PARA_DIVIDIR = 2
+
+# Pesos ILUSTRATIVOS (a soma deve ser 1.0). O avaliador pode alterá-los na interface.
+PESOS = {
+    "alcance": 0.30,
+    "severidade": 0.25,
+    "tendencia": 0.20,
+    "etapa": 0.15,
+    "confianca": 0.10,
+}
+# Valor numérico de cada nível de severidade relatada (0 a 1)
+SEVERIDADE_VALOR = {"baixa": 0.2, "media": 0.6, "alta": 1.0}
+# Importância ILUSTRATIVA de cada etapa da jornada (0 a 1)
+ETAPA_PESO = {
+    "comissao_e_pagamento": 1.0,
+    "venda_e_atribuicao": 0.9,
+    "geracao_e_divulgacao_do_link": 0.8,
+    "acompanhamento_de_desempenho": 0.8,
+    "cadastro_do_produto": 0.7,
+    "descoberta_e_inscricao_de_creators": 0.6,
+    "suporte_e_atendimento": 0.5,
+    "outra_ou_indefinida": 0.3,
+}
+TENDENCIA_JANELA_DIAS = 45          # recente = últimos 45 dias; anterior = 45 dias antes
+LIMITE_MAIORIA_ELOGIO = 0.5         # >= 50% de elogios: padrão positivo, fora do ranking
+# Como a confiança nas evidências é composta (soma 1.0)
+PESOS_CONFIANCA = {"usuarios": 0.40, "canais": 0.20, "coerencia": 0.25, "extracao": 0.15}
+USUARIOS_PARA_CONFIANCA_MAXIMA = 5
+CANAIS_PARA_CONFIANCA_MAXIMA = 3
+FATOR_PADRAO_MISTO = 0.4            # componente de coerência quando a IA marcou o grupo como misto
+
+# ---------------- Calibração da confiança (olhando os 12 padrões desta base) ----------------
+# Os limites ficam nos espaços vazios entre os valores observados (0.69/0.70 e 0.85/1.00).
+# Com dados reais, recalibrar.
+CONFIANCA_ALTA = 0.90
+CONFIANCA_MEDIA = 0.75
+
+# ---------------- Etapa 5 e 6: evidências e análise com IA ----------------
+EVIDENCIAS_JSON = PROCESSADO_DIR / "evidencias.json"
+ANALISES_JSON = PROCESSADO_DIR / "analises.json"
+CACHE_ANALISE_DIR = CACHE_DIR / "analise"
+VERSAO_PROMPT_ANALISE = "analise-v1"
+MAX_CONTRAPONTOS = 5
+USUARIOS_MINIMOS_PARA_EVIDENCIA_FORTE = 5
+
+
+# ---------------- Exportação para o site estático ----------------
+SITE_DATA_DIR = RAIZ / "docs" / "data"   # "docs/" é a pasta que o GitHub Pages publica
