@@ -66,3 +66,25 @@ class ExtracaoFeedback(BaseModel):
         if self.tipo_relato == "elogio" and self.severidade != "nao_aplicavel":
             raise ValueError("elogio deve ter severidade 'nao_aplicavel'.")
         return self
+
+
+
+class SubtemaPadrao(BaseModel):
+    descricao: str = Field(description="O que este subconjunto de relatos tem em comum.")
+    feedback_ids: list[str] = Field(
+        min_length=1, description="IDs (do grupo) que pertencem a este subtema.")
+
+
+class NomePadrao(BaseModel):
+    nome: str = Field(
+        min_length=3, max_length=90,
+        description="Nome curto e neutro do problema (até ~12 palavras), sem causas.")
+    descricao: str = Field(
+        description="1 ou 2 frases sobre o que os relatos mostram, sem inventar nada.")
+    coerente: bool = Field(
+        description="true se TODOS os relatos tratam do mesmo problema ou tema.")
+    subtemas: list[SubtemaPadrao] = Field(
+        default_factory=list, max_length=4,
+        description="Preencha quando coerente=false ou houver subproblemas claros.")
+    observacao: Optional[str] = Field(
+        default=None, description="Limitação ou ponto de atenção sobre o grupo, se houver.")

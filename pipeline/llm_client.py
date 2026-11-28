@@ -94,3 +94,58 @@ def criar_cliente() -> GeminiClient:
             "GEMINI_LLM_MODEL não definido no .env. Rode "
             "'python -m pipeline.listar_modelos' e escolha um modelo de texto.")
     return GeminiClient(chave, modelo)
+
+
+class GeminiEmbedder:
+    """Gera embeddings (vetores) de textos com o Gemini."""
+
+    def __init__(self, api_key: str, modelo: str, dimensao: int | None = None,
+                 task_type: str | None = "CLUSTERING"):
+        try:
+            from google import genai
+        except ImportError as e:
+            raise ErroConfiguracao(
+                "Pacote 'google-genai' não instalado. Rode: pip install -r requirements.txt"
+            ) from e
+        self.modelo = modelo
+        self.dimensao = dimensao
+        self.task_type = task_type
+        self._client = genai.Client(api_key=api_key)
+
+    def embutir(self, textos: list[str]) -> list[list[float]]:
+        from google.genai import types
+
+        argumentos = {}
+        if self.task_type:
+            argumentos["task_type"] = self.task_type
+        if self.dimensao:
+            argumentos["output_dimensionality"] = self.dimensao
+
+        def chamada():
+            r = self._client.models.embed_content(
+                model=self.modelo, contents=textos,
+                config=types.EmbedContentConfig(**argumentos))
+            return [list(e.values) for e in r.embeddings]
+
+        vetores = com_retry(chamada)
+        if len(vetores) != len(textos):
+            raise ErroLLM(f"O modelo devolveu {len(vetores)} vetores para {len(textos)} textos.")
+        return vetores
+
+
+def criar_embedder() -> GeminiEmbedder:
+    config.carregar_env()
+    chave = config.env("GEMINI_API_KEY")
+    modelo = config.env("GEMINI_EMBED_MODEL")
+    if not chave:
+        raise ErroConfiguracao(
+            "GEMINI_API_KEY não encontrada. Copie .env.example para .env e preencha a chave.")
+    if not modelo:
+        raise ErroConfiguracao(
+            "GEMINI_EMBED_MODEL não definido no .env. Rode "
+            "'python -m pipeline.listar_modelos' e escolha um modelo de embedding.")
+    dim = config.env("EMBED_DIM")
+    task = config.env("EMBED_TASK_TYPE", "CLUSTERING")
+    if task and task.upper() == "NENHUM":
+        task = None
+    return GeminiEmbedder(chave, modelo, int(dim) if dim else None, task)

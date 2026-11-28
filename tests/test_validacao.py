@@ -72,5 +72,27 @@ class TestRetry(unittest.TestCase):
             com_retry(lambda: (_ for _ in ()).throw(_ErroHTTP(503)), 3, 0, dormir=lambda s: None)
 
 
+
+
+class TestNomeacaoIds(unittest.TestCase):
+    GRUPO = {"FB-001", "FB-002", "FB-003"}
+
+    def test_ids_do_grupo_ok(self):
+        from pipeline.validacao import validar_nomeacao
+        self.assertEqual(validar_nomeacao(self.GRUPO, "Nome", [["FB-001"], ["FB-002", "FB-003"]]), [])
+
+    def test_id_inventado_falha(self):
+        from pipeline.validacao import validar_nomeacao
+        self.assertTrue(validar_nomeacao(self.GRUPO, "Nome", [["FB-999"]]))
+
+    def test_id_repetido_entre_subtemas_falha(self):
+        from pipeline.validacao import validar_nomeacao
+        self.assertTrue(validar_nomeacao(self.GRUPO, "Nome", [["FB-001"], ["FB-001"]]))
+
+    def test_nome_vazio_falha(self):
+        from pipeline.validacao import validar_nomeacao
+        self.assertTrue(validar_nomeacao(self.GRUPO, "  ", []))
+
+
 if __name__ == "__main__":
     unittest.main()

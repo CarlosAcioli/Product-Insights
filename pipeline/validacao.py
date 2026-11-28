@@ -40,3 +40,20 @@ def comparar_persona(declarada: str, inferida: str) -> str | None:
         return None
     return (f"Persona inferida do texto ({inferida}) difere da declarada na base "
             f"({declarada}). Mantida a declarada.")
+
+
+def validar_nomeacao(ids_do_grupo: set[str], nome: str, ids_por_subtema: list[list[str]]) -> list[str]:
+    """A IA só pode citar IDs que pertencem ao grupo; nada de IDs inventados."""
+    erros = []
+    if not nome or not nome.strip():
+        erros.append("Nome vazio.")
+    vistos = set()
+    for i, ids in enumerate(ids_por_subtema, start=1):
+        fora = [x for x in ids if x not in ids_do_grupo]
+        if fora:
+            erros.append(f"Subtema {i} cita IDs que não pertencem ao grupo: {fora}")
+        repetidos = [x for x in ids if x in vistos]
+        if repetidos:
+            erros.append(f"Subtema {i} repete IDs já usados em outro subtema: {repetidos}")
+        vistos.update(ids)
+    return erros

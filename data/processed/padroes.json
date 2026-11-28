@@ -1,0 +1,984 @@
+{
+  "parametros": {
+    "modelo_embedding": "gemini-embedding-001",
+    "dimensao_vetor": 3072,
+    "limiar_distancia_cosseno": 0.85,
+    "tamanho_minimo_grupo": 3,
+    "embeddings_centralizados": true,
+    "base_do_agrupamento": "problema",
+    "gerado_em": "2026-11-28T13:33:41+00:00"
+  },
+  "padroes": [
+    {
+      "padrao_id": "P-01",
+      "total_feedbacks": 18,
+      "usuarios_distintos": 14,
+      "similaridade_media_pares": 0.297,
+      "personas": {
+        "creator": 17,
+        "produtor": 1
+      },
+      "canais": {
+        "Ticket de suporte": 9,
+        "Reunião com usuário": 3,
+        "Rede social": 4,
+        "Avaliação na loja de apps": 2
+      },
+      "feedbacks_por_mes": {
+        "2026-06": 3,
+        "2026-07": 1,
+        "2026-08": 2,
+        "2026-09": 2,
+        "2026-10": 6,
+        "2026-11": 4
+      },
+      "data_inicio": "2026-06-10",
+      "data_fim": "2026-11-20",
+      "feedback_ids": [
+        "FB-003",
+        "FB-007",
+        "FB-008",
+        "FB-022",
+        "FB-025",
+        "FB-030",
+        "FB-045",
+        "FB-050",
+        "FB-054",
+        "FB-061",
+        "FB-067",
+        "FB-074",
+        "FB-079",
+        "FB-080",
+        "FB-091",
+        "FB-094",
+        "FB-099",
+        "FB-100"
+      ],
+      "representativos": [
+        "FB-022",
+        "FB-003",
+        "FB-045"
+      ],
+      "aviso_poucos_usuarios": false,
+      "composicao": {
+        "tipo_relato": {
+          "duvida": 6,
+          "problema": 11,
+          "sugestao": 1
+        },
+        "severidade": {
+          "media": 10,
+          "baixa": 5,
+          "alta": 2,
+          "nao_aplicavel": 1
+        },
+        "etapa_jornada": {
+          "comissao_e_pagamento": 15,
+          "cadastro_do_produto": 1,
+          "descoberta_e_inscricao_de_creators": 1,
+          "venda_e_atribuicao": 1
+        },
+        "sem_extracao": 0
+      },
+      "nomeacao": {
+        "nome": "Dúvidas e falta de clareza sobre prazos, regras e cálculo de comissões",
+        "descricao": "Os usuários relatam falta de informações claras sobre prazos de repasse, regras de cálculo, alteração de status de vendas e descontos em comissões.",
+        "coerente": false,
+        "subtemas": [
+          {
+            "descricao": "Dúvidas sobre prazos de liberação e datas de repasse da comissão",
+            "feedback_ids": [
+              "FB-003",
+              "FB-008",
+              "FB-025",
+              "FB-045",
+              "FB-080",
+              "FB-100"
+            ]
+          },
+          {
+            "descricao": "Descontos, estornos e alteração de status de vendas sem aviso ou explicação",
+            "feedback_ids": [
+              "FB-022",
+              "FB-030",
+              "FB-054",
+              "FB-061",
+              "FB-067",
+              "FB-074",
+              "FB-079",
+              "FB-091",
+              "FB-094",
+              "FB-099"
+            ]
+          },
+          {
+            "descricao": "Dificuldade em definir ou avaliar percentuais de comissão adequados",
+            "feedback_ids": [
+              "FB-007",
+              "FB-050"
+            ]
+          }
+        ],
+        "observacao": "O grupo mistura relatos de creators com dúvidas sobre prazos e descontos e produtores com dúvidas sobre qual percentual de comissão definir."
+      },
+      "status_nomeacao": "ok",
+      "erros_validacao": [],
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "versao_prompt": "nomeacao-v1",
+        "chave": "f6cf17aab017363f",
+        "gerado_em": "2026-11-28T13:36:32+00:00"
+      }
+    },
+    {
+      "padrao_id": "P-02",
+      "total_feedbacks": 17,
+      "usuarios_distintos": 14,
+      "similaridade_media_pares": 0.327,
+      "personas": {
+        "marca": 10,
+        "produtor": 6,
+        "creator": 1
+      },
+      "canais": {
+        "Reunião com usuário": 6,
+        "Ticket de suporte": 7,
+        "Avaliação na loja de apps": 2,
+        "Rede social": 2
+      },
+      "feedbacks_por_mes": {
+        "2026-06": 1,
+        "2026-07": 4,
+        "2026-08": 4,
+        "2026-09": 3,
+        "2026-10": 3,
+        "2026-11": 2
+      },
+      "data_inicio": "2026-06-15",
+      "data_fim": "2026-11-11",
+      "feedback_ids": [
+        "FB-004",
+        "FB-009",
+        "FB-012",
+        "FB-018",
+        "FB-021",
+        "FB-023",
+        "FB-026",
+        "FB-027",
+        "FB-035",
+        "FB-039",
+        "FB-042",
+        "FB-047",
+        "FB-059",
+        "FB-066",
+        "FB-076",
+        "FB-086",
+        "FB-092"
+      ],
+      "representativos": [
+        "FB-039",
+        "FB-047",
+        "FB-035"
+      ],
+      "aviso_poucos_usuarios": false,
+      "composicao": {
+        "tipo_relato": {
+          "problema": 12,
+          "sugestao": 2,
+          "duvida": 3
+        },
+        "severidade": {
+          "media": 10,
+          "nao_aplicavel": 2,
+          "baixa": 4,
+          "alta": 1
+        },
+        "etapa_jornada": {
+          "acompanhamento_de_desempenho": 4,
+          "descoberta_e_inscricao_de_creators": 10,
+          "cadastro_do_produto": 2,
+          "comissao_e_pagamento": 1
+        },
+        "sem_extracao": 0
+      },
+      "nomeacao": {
+        "nome": "Dificuldades de gestão e falta de visibilidade sobre creators",
+        "descricao": "Os usuários relatam dificuldades para aprovar, identificar o desempenho, visualizar o público e gerenciar o envio de links e comissões dos creators.",
+        "coerente": false,
+        "subtemas": [
+          {
+            "descricao": "Dificuldades e demora no fluxo de aprovação de inscrições de creators",
+            "feedback_ids": [
+              "FB-009",
+              "FB-018",
+              "FB-026",
+              "FB-039",
+              "FB-047",
+              "FB-059",
+              "FB-066"
+            ]
+          },
+          {
+            "descricao": "Falta de visibilidade sobre vendas, desempenho e perfil dos creators",
+            "feedback_ids": [
+              "FB-004",
+              "FB-012",
+              "FB-027",
+              "FB-035",
+              "FB-076",
+              "FB-092"
+            ]
+          },
+          {
+            "descricao": "Dúvidas sobre visibilidade de produtos, comissões e devoluções",
+            "feedback_ids": [
+              "FB-021",
+              "FB-042",
+              "FB-086"
+            ]
+          },
+          {
+            "descricao": "Inscrição em produtos sem afinidade com o público",
+            "feedback_ids": [
+              "FB-023"
+            ]
+          }
+        ],
+        "observacao": "O grupo mistura relatos de produtores e de creators, além de abranger desde o fluxo de aprovação até o acompanhamento de vendas e comissões."
+      },
+      "status_nomeacao": "ok",
+      "erros_validacao": [],
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "versao_prompt": "nomeacao-v1",
+        "chave": "146bb8f0d95a5fc9",
+        "gerado_em": "2026-11-28T13:36:35+00:00"
+      }
+    },
+    {
+      "padrao_id": "P-03",
+      "total_feedbacks": 12,
+      "usuarios_distintos": 10,
+      "similaridade_media_pares": 0.286,
+      "personas": {
+        "creator": 12
+      },
+      "canais": {
+        "Ticket de suporte": 5,
+        "Avaliação na loja de apps": 2,
+        "Rede social": 3,
+        "Reunião com usuário": 2
+      },
+      "feedbacks_por_mes": {
+        "2026-07": 1,
+        "2026-09": 1,
+        "2026-10": 9,
+        "2026-11": 1
+      },
+      "data_inicio": "2026-07-20",
+      "data_fim": "2026-11-09",
+      "feedback_ids": [
+        "FB-017",
+        "FB-043",
+        "FB-055",
+        "FB-056",
+        "FB-058",
+        "FB-062",
+        "FB-065",
+        "FB-069",
+        "FB-070",
+        "FB-072",
+        "FB-075",
+        "FB-090"
+      ],
+      "representativos": [
+        "FB-017",
+        "FB-072",
+        "FB-056"
+      ],
+      "aviso_poucos_usuarios": false,
+      "composicao": {
+        "tipo_relato": {
+          "duvida": 6,
+          "problema": 4,
+          "sugestao": 2
+        },
+        "severidade": {
+          "baixa": 6,
+          "media": 4,
+          "nao_aplicavel": 2
+        },
+        "etapa_jornada": {
+          "acompanhamento_de_desempenho": 11,
+          "geracao_e_divulgacao_do_link": 1
+        },
+        "sem_extracao": 0
+      },
+      "nomeacao": {
+        "nome": "Dificuldade em visualizar cliques e métricas de desempenho dos links",
+        "descricao": "Os usuários relatam falta de clareza, ausência de dados ou dificuldade em entender os cliques, a origem e o desempenho de seus links de divulgação no painel.",
+        "coerente": true,
+        "subtemas": [],
+        "observacao": null
+      },
+      "status_nomeacao": "ok",
+      "erros_validacao": [],
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "versao_prompt": "nomeacao-v1",
+        "chave": "3c50aab5f8293748",
+        "gerado_em": "2026-11-28T13:36:38+00:00"
+      }
+    },
+    {
+      "padrao_id": "P-04",
+      "total_feedbacks": 11,
+      "usuarios_distintos": 10,
+      "similaridade_media_pares": 0.279,
+      "personas": {
+        "creator": 8,
+        "marca": 2,
+        "produtor": 1
+      },
+      "canais": {
+        "Avaliação na loja de apps": 4,
+        "Reunião com usuário": 2,
+        "Rede social": 3,
+        "Ticket de suporte": 2
+      },
+      "feedbacks_por_mes": {
+        "2026-07": 1,
+        "2026-08": 3,
+        "2026-09": 2,
+        "2026-10": 2,
+        "2026-11": 3
+      },
+      "data_inicio": "2026-07-04",
+      "data_fim": "2026-11-14",
+      "feedback_ids": [
+        "FB-011",
+        "FB-024",
+        "FB-031",
+        "FB-034",
+        "FB-041",
+        "FB-051",
+        "FB-060",
+        "FB-077",
+        "FB-085",
+        "FB-089",
+        "FB-095"
+      ],
+      "representativos": [
+        "FB-011",
+        "FB-077",
+        "FB-085"
+      ],
+      "aviso_poucos_usuarios": false,
+      "composicao": {
+        "tipo_relato": {
+          "elogio": 9,
+          "sugestao": 2
+        },
+        "severidade": {
+          "nao_aplicavel": 11
+        },
+        "etapa_jornada": {
+          "outra_ou_indefinida": 5,
+          "venda_e_atribuicao": 1,
+          "comissao_e_pagamento": 1,
+          "suporte_e_atendimento": 1,
+          "acompanhamento_de_desempenho": 3
+        },
+        "sem_extracao": 0
+      },
+      "nomeacao": {
+        "nome": "Relatos positivos e sugestões sobre usabilidade e recursos da plataforma",
+        "descricao": "Os usuários relatam experiências positivas com facilidade de uso, painéis, comissões e suporte, além de sugerirem novos recursos.",
+        "coerente": false,
+        "subtemas": [
+          {
+            "descricao": "Relatos positivos gerais sobre divulgação, vendas, comissões, suporte e recomendação",
+            "feedback_ids": [
+              "FB-011",
+              "FB-024",
+              "FB-031",
+              "FB-041",
+              "FB-051",
+              "FB-089",
+              "FB-095"
+            ]
+          },
+          {
+            "descricao": "Relatos sobre a clareza e acompanhamento dos links e painéis de cliques e vendas",
+            "feedback_ids": [
+              "FB-060",
+              "FB-077",
+              "FB-085"
+            ]
+          },
+          {
+            "descricao": "Sugestão de funcionalidade de integração com Shopify",
+            "feedback_ids": [
+              "FB-034"
+            ]
+          }
+        ],
+        "observacao": "O grupo mistura elogios gerais, opiniões específicas sobre painéis e uma sugestão de nova integração."
+      },
+      "status_nomeacao": "ok",
+      "erros_validacao": [],
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "versao_prompt": "nomeacao-v1",
+        "chave": "a5642775e78a60a3",
+        "gerado_em": "2026-11-28T13:36:41+00:00"
+      }
+    },
+    {
+      "padrao_id": "P-05",
+      "total_feedbacks": 7,
+      "usuarios_distintos": 6,
+      "similaridade_media_pares": 0.24,
+      "personas": {
+        "creator": 7
+      },
+      "canais": {
+        "Reunião com usuário": 2,
+        "Avaliação na loja de apps": 3,
+        "Ticket de suporte": 1,
+        "Rede social": 1
+      },
+      "feedbacks_por_mes": {
+        "2026-06": 2,
+        "2026-07": 1,
+        "2026-08": 1,
+        "2026-09": 1,
+        "2026-10": 1,
+        "2026-11": 1
+      },
+      "data_inicio": "2026-06-05",
+      "data_fim": "2026-11-02",
+      "feedback_ids": [
+        "FB-001",
+        "FB-006",
+        "FB-010",
+        "FB-032",
+        "FB-038",
+        "FB-063",
+        "FB-083"
+      ],
+      "representativos": [
+        "FB-063",
+        "FB-032",
+        "FB-001"
+      ],
+      "aviso_poucos_usuarios": false,
+      "composicao": {
+        "tipo_relato": {
+          "problema": 4,
+          "duvida": 1,
+          "sugestao": 2
+        },
+        "severidade": {
+          "media": 3,
+          "baixa": 2,
+          "nao_aplicavel": 2
+        },
+        "etapa_jornada": {
+          "descoberta_e_inscricao_de_creators": 6,
+          "acompanhamento_de_desempenho": 1
+        },
+        "sem_extracao": 0
+      },
+      "nomeacao": {
+        "nome": "Dificuldade na busca, filtragem e avaliação de produtos no catálogo",
+        "descricao": "Os creators relatam dificuldade para encontrar itens adequados ao seu nicho, falta de filtros, excesso de opções e ausência de dados de conversão e desempenho na listagem.",
+        "coerente": true,
+        "subtemas": [],
+        "observacao": null
+      },
+      "status_nomeacao": "ok",
+      "erros_validacao": [],
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "versao_prompt": "nomeacao-v1",
+        "chave": "cf8ae3be6164a89b",
+        "gerado_em": "2026-11-28T13:36:44+00:00"
+      }
+    },
+    {
+      "padrao_id": "P-06",
+      "total_feedbacks": 7,
+      "usuarios_distintos": 6,
+      "similaridade_media_pares": 0.321,
+      "personas": {
+        "creator": 4,
+        "marca": 2,
+        "produtor": 1
+      },
+      "canais": {
+        "Avaliação na loja de apps": 2,
+        "Rede social": 2,
+        "Ticket de suporte": 2,
+        "Reunião com usuário": 1
+      },
+      "feedbacks_por_mes": {
+        "2026-07": 1,
+        "2026-08": 1,
+        "2026-09": 2,
+        "2026-10": 1,
+        "2026-11": 2
+      },
+      "data_inicio": "2026-07-12",
+      "data_fim": "2026-11-16",
+      "feedback_ids": [
+        "FB-015",
+        "FB-033",
+        "FB-040",
+        "FB-049",
+        "FB-071",
+        "FB-088",
+        "FB-097"
+      ],
+      "representativos": [
+        "FB-015",
+        "FB-071",
+        "FB-088"
+      ],
+      "aviso_poucos_usuarios": false,
+      "composicao": {
+        "tipo_relato": {
+          "problema": 6,
+          "outro": 1
+        },
+        "severidade": {
+          "alta": 3,
+          "media": 3,
+          "baixa": 1
+        },
+        "etapa_jornada": {
+          "suporte_e_atendimento": 6,
+          "outra_ou_indefinida": 1
+        },
+        "sem_extracao": 0
+      },
+      "nomeacao": {
+        "nome": "Demora e respostas insatisfatórias no atendimento de suporte",
+        "descricao": "Os usuários relatam demora excessiva na resposta aos chamados, ausência de retorno e respostas padronizadas que demonstram falta de atenção ao problema relatado.",
+        "coerente": false,
+        "subtemas": [
+          {
+            "descricao": "Demora e falta de resposta aos chamados abertos",
+            "feedback_ids": [
+              "FB-015",
+              "FB-033",
+              "FB-071"
+            ]
+          },
+          {
+            "descricao": "Respostas padronizadas, repetitivas ou que ignoram o conteúdo enviado",
+            "feedback_ids": [
+              "FB-040",
+              "FB-049",
+              "FB-088"
+            ]
+          }
+        ],
+        "observacao": "O relato FB-097 trata de dúvida geral sobre a continuidade de uso da plataforma e não aborda diretamente o atendimento de suporte."
+      },
+      "status_nomeacao": "ok",
+      "erros_validacao": [],
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "versao_prompt": "nomeacao-v1",
+        "chave": "9f4895fa9899ab2f",
+        "gerado_em": "2026-11-28T13:36:46+00:00"
+      }
+    },
+    {
+      "padrao_id": "P-07",
+      "total_feedbacks": 6,
+      "usuarios_distintos": 6,
+      "similaridade_media_pares": 0.266,
+      "personas": {
+        "creator": 3,
+        "marca": 1,
+        "produtor": 2
+      },
+      "canais": {
+        "Avaliação na loja de apps": 3,
+        "Rede social": 2,
+        "Reunião com usuário": 1
+      },
+      "feedbacks_por_mes": {
+        "2026-06": 1,
+        "2026-07": 2,
+        "2026-08": 1,
+        "2026-09": 1,
+        "2026-10": 1
+      },
+      "data_inicio": "2026-06-18",
+      "data_fim": "2026-10-31",
+      "feedback_ids": [
+        "FB-005",
+        "FB-014",
+        "FB-020",
+        "FB-036",
+        "FB-052",
+        "FB-081"
+      ],
+      "representativos": [
+        "FB-052",
+        "FB-014",
+        "FB-036"
+      ],
+      "aviso_poucos_usuarios": false,
+      "composicao": {
+        "tipo_relato": {
+          "sugestao": 4,
+          "problema": 2
+        },
+        "severidade": {
+          "nao_aplicavel": 3,
+          "baixa": 2,
+          "media": 1
+        },
+        "etapa_jornada": {
+          "outra_ou_indefinida": 3,
+          "cadastro_do_produto": 3
+        },
+        "sem_extracao": 0
+      },
+      "nomeacao": {
+        "nome": "Pedidos de novas funcionalidades e dificuldades no cadastro da plataforma",
+        "descricao": "Os relatos cobrem sugestões de recursos visuais e de idioma, além de dificuldades e excesso de etapas no cadastro.",
+        "coerente": false,
+        "subtemas": [
+          {
+            "descricao": "Sugestões de melhorias visuais, idioma e perfil",
+            "feedback_ids": [
+              "FB-005",
+              "FB-020",
+              "FB-081"
+            ]
+          },
+          {
+            "descricao": "Dificuldades, excesso de etapas e falta de orientações no cadastro",
+            "feedback_ids": [
+              "FB-014",
+              "FB-036",
+              "FB-052"
+            ]
+          }
+        ],
+        "observacao": "O grupo mistura sugestões gerais de funcionalidades com reclamações específicas sobre o processo de cadastro."
+      },
+      "status_nomeacao": "ok",
+      "erros_validacao": [],
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "versao_prompt": "nomeacao-v1",
+        "chave": "7d3e03a33cf558bf",
+        "gerado_em": "2026-11-28T13:36:49+00:00"
+      }
+    },
+    {
+      "padrao_id": "P-08",
+      "total_feedbacks": 5,
+      "usuarios_distintos": 4,
+      "similaridade_media_pares": 0.451,
+      "personas": {
+        "creator": 5
+      },
+      "canais": {
+        "Reunião com usuário": 2,
+        "Ticket de suporte": 3
+      },
+      "feedbacks_por_mes": {
+        "2026-08": 1,
+        "2026-09": 1,
+        "2026-10": 1,
+        "2026-11": 2
+      },
+      "data_inicio": "2026-08-12",
+      "data_fim": "2026-11-12",
+      "feedback_ids": [
+        "FB-028",
+        "FB-048",
+        "FB-078",
+        "FB-087",
+        "FB-093"
+      ],
+      "representativos": [
+        "FB-028",
+        "FB-093",
+        "FB-078"
+      ],
+      "aviso_poucos_usuarios": false,
+      "composicao": {
+        "tipo_relato": {
+          "problema": 3,
+          "duvida": 2
+        },
+        "severidade": {
+          "baixa": 3,
+          "media": 2
+        },
+        "etapa_jornada": {
+          "acompanhamento_de_desempenho": 5
+        },
+        "sem_extracao": 0
+      },
+      "nomeacao": {
+        "nome": "Dificuldades de compreensão e visualização de dados no painel de desempenho",
+        "descricao": "Os creators relatam dificuldades para entender as informações, interpretar os termos e verificar os resultados das divulgações no painel.",
+        "coerente": true,
+        "subtemas": [],
+        "observacao": null
+      },
+      "status_nomeacao": "ok",
+      "erros_validacao": [],
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "versao_prompt": "nomeacao-v1",
+        "chave": "559d98c8577cd9c7",
+        "gerado_em": "2026-11-28T13:36:52+00:00"
+      }
+    },
+    {
+      "padrao_id": "P-09",
+      "total_feedbacks": 4,
+      "usuarios_distintos": 4,
+      "similaridade_media_pares": 0.222,
+      "personas": {
+        "marca": 3,
+        "creator": 1
+      },
+      "canais": {
+        "Reunião com usuário": 3,
+        "Ticket de suporte": 1
+      },
+      "feedbacks_por_mes": {
+        "2026-06": 1,
+        "2026-08": 1,
+        "2026-10": 1,
+        "2026-11": 1
+      },
+      "data_inicio": "2026-06-08",
+      "data_fim": "2026-11-18",
+      "feedback_ids": [
+        "FB-002",
+        "FB-029",
+        "FB-073",
+        "FB-098"
+      ],
+      "representativos": [
+        "FB-029",
+        "FB-073",
+        "FB-098"
+      ],
+      "aviso_poucos_usuarios": false,
+      "composicao": {
+        "tipo_relato": {
+          "problema": 2,
+          "elogio": 1,
+          "sugestao": 1
+        },
+        "severidade": {
+          "media": 2,
+          "nao_aplicavel": 2
+        },
+        "etapa_jornada": {
+          "cadastro_do_produto": 3,
+          "acompanhamento_de_desempenho": 1
+        },
+        "sem_extracao": 0
+      },
+      "nomeacao": {
+        "nome": "Dificuldades e sugestões sobre definição e acompanhamento de comissões",
+        "descricao": "Os relatos tratam de dúvidas no cadastro da comissão, falta de opção para alteração posterior, elogio à definição por produto e pedido de extrato detalhado.",
+        "coerente": false,
+        "subtemas": [
+          {
+            "descricao": "Dificuldade em definir ou alterar a comissão do produto",
+            "feedback_ids": [
+              "FB-002",
+              "FB-029"
+            ]
+          },
+          {
+            "descricao": "Elogio à funcionalidade de definir comissão por produto",
+            "feedback_ids": [
+              "FB-073"
+            ]
+          },
+          {
+            "descricao": "Solicitação de extrato detalhado de vendas e comissões",
+            "feedback_ids": [
+              "FB-098"
+            ]
+          }
+        ],
+        "observacao": "O grupo mistura um relato positivo com solicitações de melhoria e dificuldades pontuais em fluxos diferentes."
+      },
+      "status_nomeacao": "ok",
+      "erros_validacao": [],
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "versao_prompt": "nomeacao-v1",
+        "chave": "33551849f535232d",
+        "gerado_em": "2026-11-28T13:36:54+00:00"
+      }
+    },
+    {
+      "padrao_id": "P-10",
+      "total_feedbacks": 4,
+      "usuarios_distintos": 4,
+      "similaridade_media_pares": 0.438,
+      "personas": {
+        "creator": 4
+      },
+      "canais": {
+        "Avaliação na loja de apps": 2,
+        "Ticket de suporte": 2
+      },
+      "feedbacks_por_mes": {
+        "2026-07": 1,
+        "2026-09": 1,
+        "2026-10": 2
+      },
+      "data_inicio": "2026-07-08",
+      "data_fim": "2026-10-13",
+      "feedback_ids": [
+        "FB-013",
+        "FB-037",
+        "FB-053",
+        "FB-064"
+      ],
+      "representativos": [
+        "FB-064",
+        "FB-037",
+        "FB-013"
+      ],
+      "aviso_poucos_usuarios": false,
+      "composicao": {
+        "tipo_relato": {
+          "problema": 3,
+          "duvida": 1
+        },
+        "severidade": {
+          "media": 2,
+          "baixa": 1,
+          "alta": 1
+        },
+        "etapa_jornada": {
+          "comissao_e_pagamento": 4
+        },
+        "sem_extracao": 0
+      },
+      "nomeacao": {
+        "nome": "Demora e falta de previsibilidade na liberação e no saque de valores",
+        "descricao": "Os relatos indicam insatisfação com a lentidão na liberação do dinheiro, solicitações de saque retidas em análise e dúvidas sobre os prazos exatos para o pagamento.",
+        "coerente": true,
+        "subtemas": [],
+        "observacao": null
+      },
+      "status_nomeacao": "ok",
+      "erros_validacao": [],
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "versao_prompt": "nomeacao-v1",
+        "chave": "a6d972d92c8aa828",
+        "gerado_em": "2026-11-28T13:36:57+00:00"
+      }
+    },
+    {
+      "padrao_id": "P-11",
+      "total_feedbacks": 3,
+      "usuarios_distintos": 3,
+      "similaridade_media_pares": 0.28,
+      "personas": {
+        "creator": 1,
+        "produtor": 2
+      },
+      "canais": {
+        "Rede social": 1,
+        "Ticket de suporte": 1,
+        "Avaliação na loja de apps": 1
+      },
+      "feedbacks_por_mes": {
+        "2026-07": 1,
+        "2026-10": 2
+      },
+      "data_inicio": "2026-07-15",
+      "data_fim": "2026-10-16",
+      "feedback_ids": [
+        "FB-016",
+        "FB-057",
+        "FB-068"
+      ],
+      "representativos": [
+        "FB-057",
+        "FB-068",
+        "FB-016"
+      ],
+      "aviso_poucos_usuarios": false,
+      "composicao": {
+        "tipo_relato": {
+          "duvida": 3
+        },
+        "severidade": {
+          "baixa": 3
+        },
+        "etapa_jornada": {
+          "descoberta_e_inscricao_de_creators": 1,
+          "outra_ou_indefinida": 1,
+          "cadastro_do_produto": 1
+        },
+        "sem_extracao": 0
+      },
+      "nomeacao": {
+        "nome": "Dúvidas e falta de informações em funcionalidades da plataforma",
+        "descricao": "Os relatos mostram dúvidas sobre produtos mais vendidos, emissão de nota fiscal e confirmação de cadastro de produto.",
+        "coerente": false,
+        "subtemas": [
+          {
+            "descricao": "Dúvida sobre produtos mais vendidos antes da inscrição",
+            "feedback_ids": [
+              "FB-016"
+            ]
+          },
+          {
+            "descricao": "Dúvida sobre a existência de função para emissão de nota fiscal",
+            "feedback_ids": [
+              "FB-057"
+            ]
+          },
+          {
+            "descricao": "Dúvida sobre a conclusão do cadastro de produto por falta de confirmação",
+            "feedback_ids": [
+              "FB-068"
+            ]
+          }
+        ],
+        "observacao": "O grupo mistura três temas completamente diferentes de dúvidas dos usuários, sendo mantido como incoerente."
+      },
+      "status_nomeacao": "ok",
+      "erros_validacao": [],
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "versao_prompt": "nomeacao-v1",
+        "chave": "0182e04036474ab2",
+        "gerado_em": "2026-11-28T13:36:59+00:00"
+      }
+    }
+  ],
+  "sem_padrao": [
+    "FB-019",
+    "FB-044",
+    "FB-046",
+    "FB-082",
+    "FB-084",
+    "FB-096"
+  ]
+}

@@ -43,3 +43,16 @@ python -m pipeline.run_extraction              # todos
 Resultado: `data/processed/extracoes.json`. Respostas ficam em cache (`data/cache/`, não versionado), então repetir o comando não gasta cota.
 
 Status de cada relato: `ok`, `alerta` (extração válida com aviso), `revisar` (IA não passou na validação) e `erro_api`.
+
+## Etapa 3: embeddings e agrupamento semântico
+
+No `.env`, preencha também `GEMINI_EMBED_MODEL` (use `python -m pipeline.listar_modelos`).
+Opcionais: `EMBED_DIM` (ex.: 768) e `EMBED_TASK_TYPE` (`NENHUM` desliga o tipo de tarefa, caso o modelo reclame).
+
+```
+python -m pipeline.ajustar_agrupamento --gabarito   # tabela de limiares (+ conferência interna)
+python -m pipeline.run_agrupamento                  # agrupa e imprime os grupos
+python -m pipeline.run_agrupamento --limiar 0.40    # com outro limiar
+```
+Resultado: `data/processed/agrupamento.json`. Os vetores ficam em cache (`data/cache/embeddings.json`).
+O `--gabarito` só existe para conferir a descoberta; o pipeline normal nunca lê o gabarito.
